@@ -1,12 +1,18 @@
-% Tabel tidak dipotong ke halaman berikutnya: jika tidak muat di sisa halaman,
-% seluruh tabel (beserta judulnya) pindah ke halaman berikutnya.
-\begin{table}[H]
-\caption{Ringkasan modul aplikasi SIMS}\label{tab:modul-sims}
-\renewcommand{\arraystretch}{1.15}
-\begin{tabular}{|>{\raggedright\arraybackslash}p{3.4cm}|>{\raggedright\arraybackslash}p{8.6cm}|}
+% Tabel boleh berlanjut ke halaman berikutnya (longtable). Pada halaman
+% lanjutan, judul tabel diulang dengan keterangan "(lanjutan)" beserta
+% baris judul kolomnya.
+{\renewcommand{\arraystretch}{1.15}
+\begin{longtable}{|>{\raggedright\arraybackslash}p{3.4cm}|>{\raggedright\arraybackslash}p{8.6cm}|}
+\caption{Ringkasan modul aplikasi SIMS}\label{tab:modul-sims}\\
 \hline
 \textbf{Modul} & \textbf{Deskripsi} \\
 \hline
+\endfirsthead
+\caption[]{Ringkasan modul aplikasi SIMS (lanjutan)}\\
+\hline
+\textbf{Modul} & \textbf{Deskripsi} \\
+\hline
+\endhead
 \asing{Stakeholder Data} & Profil dan analisis \asing{stakeholder} (\asing{Power, Interest, Support, Engagement, Relationship}) serta \asing{Resume Stakeholder}. \\
 \hline
 \asing{Issue} & Pengelolaan isu berdasarkan kategori, risiko, dan prioritas yang terhubung dengan \asing{stakeholder}. \\
@@ -19,5 +25,4 @@
 \hline
 \asing{Master Data} & Data acuan terpusat, meliputi \asing{Area, Stakeholder Category, Issue Category}, Level \asing{Power-Interest}, dan \asing{Institution}. \\
 \hline
-\end{tabular}
-\end{table}
+\end{longtable}}

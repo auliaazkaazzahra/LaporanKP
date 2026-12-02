@@ -1,12 +1,18 @@
-% Tabel tidak dipotong ke halaman berikutnya: jika tidak muat di sisa halaman,
-% seluruh tabel (beserta judulnya) pindah ke halaman berikutnya.
-\begin{table}[H]
-\caption{Masukan \asing{user} pada \asing{checkpoint} SIMS}\label{tab:masukan-user}
-\renewcommand{\arraystretch}{1.15}
-\begin{tabular}{|>{\raggedright\arraybackslash}p{3.4cm}|>{\raggedright\arraybackslash}p{8.6cm}|}
+% Tabel boleh berlanjut ke halaman berikutnya (longtable). Pada halaman
+% lanjutan, judul tabel diulang dengan keterangan "(lanjutan)" beserta
+% baris judul kolomnya.
+{\renewcommand{\arraystretch}{1.15}
+\begin{longtable}{|>{\raggedright\arraybackslash}p{3.4cm}|>{\raggedright\arraybackslash}p{8.6cm}|}
+\caption{Masukan \asing{user} pada \asing{checkpoint} SIMS}\label{tab:masukan-user}\\
 \hline
 \textbf{Modul} & \textbf{Masukan \asing{User}} \\
 \hline
+\endfirsthead
+\caption[]{Masukan \asing{user} pada \asing{checkpoint} SIMS (lanjutan)}\\
+\hline
+\textbf{Modul} & \textbf{Masukan \asing{User}} \\
+\hline
+\endhead
 \asing{Stakeholder Data} & Menambahkan definisi pada analisis \asing{stakeholder}; memperbarui \asing{master data} Kelompok, Sub Kelompok, dan Nama Instansi; mencegah duplikasi nama \asing{stakeholder}; menyediakan profil \asing{stakeholder} dalam PDF\label{sk:pdf} yang dapat diunduh dan dicetak. \\
 \hline
 \asing{Issue} & Menambahkan definisi dan skala \asing{Risk Category} serta definisi Dampak terhadap \asing{License to Operate}; merevisi \asing{master data} Kategori dan Sub Kategori \asing{Issue}; menyematkan grafik analisis. \\
@@ -15,5 +21,4 @@
 \hline
 Akses SIMS & Membatasi akses aplikasi; pihak lain harus didaftarkan terlebih dahulu. \\
 \hline
-\end{tabular}
-\end{table}
+\end{longtable}}

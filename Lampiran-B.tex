@@ -3,49 +3,54 @@
 \label{lamp:b}
 Lampiran ini memuat dokumentasi kegiatan selama pelaksanaan kerja praktik, mulai dari Gambar~\ref{fig:b1} hingga Gambar~\ref{fig:b12}.
 
+% Semua foto dibuat berukuran sama dengan Gambar B.1: selebar kolom dengan
+% rasio 16:9. Foto 4:3 (B.11 dan B.12) dipotong sedikit atas-bawahnya (trim)
+% agar tidak gepeng.
+\newcommand{\fotolamp}[2][]{\includegraphics[#1,width=\linewidth,height=0.5625\linewidth]{#2}}
+
 % Setiap baris berisi dua foto yang masing-masing memiliki nomor gambar sendiri
 \begin{figure}[H]
     \begin{floatrow}
-        \ffigbox{\includegraphics[width=\linewidth,height=4.2cm,keepaspectratio]{images/lampiran-b/b1.png}}
+        \ffigbox{\fotolamp{images/lampiran-b/b1.png}}
                 {\caption{\asing{Weekly Report} UAT}\label{fig:b1}}
-        \ffigbox{\includegraphics[width=\linewidth,height=4.2cm,keepaspectratio]{images/lampiran-b/b2.png}}
+        \ffigbox{\fotolamp{images/lampiran-b/b2.png}}
                 {\caption{Pembahasan tugas \asing{redesign dashboard} bersama mentor}\label{fig:b2}}
     \end{floatrow}
     \vspace{1cm}
     \begin{floatrow}
-        \ffigbox{\includegraphics[width=\linewidth,height=4.2cm,keepaspectratio]{images/lampiran-b/b3.png}}
+        \ffigbox{\fotolamp{images/lampiran-b/b3.png}}
                 {\caption{Komet Webinar}\label{fig:b3}}
-        \ffigbox{\includegraphics[width=\linewidth,height=4.2cm,keepaspectratio]{images/lampiran-b/b4.png}}
+        \ffigbox{\fotolamp{images/lampiran-b/b4.png}}
                 {\caption{Pengenalan proyek SIMS}\label{fig:b4}}
     \end{floatrow}
     \vspace{1cm}
     \begin{floatrow}
-        \ffigbox{\includegraphics[width=\linewidth,height=4.2cm,keepaspectratio]{images/lampiran-b/b5.png}}
+        \ffigbox{\fotolamp{images/lampiran-b/b5.png}}
                 {\caption{\asing{Setup layout} sesuai standar ADS}\label{fig:b5}}
-        \ffigbox{\includegraphics[width=\linewidth,height=4.2cm,keepaspectratio]{images/lampiran-b/b6.png}}
+        \ffigbox{\fotolamp{images/lampiran-b/b6.png}}
                 {\caption{\asing{Setup} basis data lokal SIMS}\label{fig:b6}}
     \end{floatrow}
 \end{figure}
 
 \begin{figure}[H]
     \begin{floatrow}
-        \ffigbox{\includegraphics[width=\linewidth,height=4.2cm,keepaspectratio]{images/lampiran-b/b7.png}}
+        \ffigbox{\fotolamp{images/lampiran-b/b7.png}}
                 {\caption{Proses \asing{redesign dashboard} Power BI}\label{fig:b7}}
-        \ffigbox{\includegraphics[width=\linewidth,height=4.2cm,keepaspectratio]{images/lampiran-b/b8.png}}
+        \ffigbox{\fotolamp{images/lampiran-b/b8.png}}
                 {\caption{Pelaksanaan UAT SIMS bersama \asing{user}}\label{fig:b8}}
     \end{floatrow}
     \vspace{1cm}
     \begin{floatrow}
-        \ffigbox{\includegraphics[width=\linewidth,height=4.2cm,keepaspectratio]{images/lampiran-b/b9.jpg}}
+        \ffigbox{\fotolamp{images/lampiran-b/b9.jpg}}
                 {\caption{Lomba 17-an}\label{fig:b9}}
-        \ffigbox{\includegraphics[width=\linewidth,height=4.2cm,keepaspectratio]{images/lampiran-b/b10.jpg}}
+        \ffigbox{\fotolamp{images/lampiran-b/b10.jpg}}
                 {\caption{Dokumentasi bersama rekan kerja praktik}\label{fig:b10}}
     \end{floatrow}
     \vspace{1cm}
     \begin{floatrow}
-        \ffigbox{\includegraphics[width=\linewidth,height=4.2cm,keepaspectratio]{images/lampiran-b/b11.jpg}}
+        \ffigbox{\fotolamp[trim=0 100 0 140,clip]{images/lampiran-b/b11.jpg}}
                 {\caption{Presentasi final kerja praktik}\label{fig:b11}}
-        \ffigbox{\includegraphics[width=\linewidth,height=4.2cm,keepaspectratio]{images/lampiran-b/b12.jpg}}
+        \ffigbox{\fotolamp[trim=0 100 0 140,clip]{images/lampiran-b/b12.jpg}}
                 {\caption{Dokumentasi setelah presentasi final}\label{fig:b12}}
     \end{floatrow}
 \end{figure}

@@ -35,8 +35,10 @@
 % ==========================================
 % (1) Paragraf tidak boleh terpotong ke halaman berikutnya: jika tidak muat
 %     di sisa halaman, seluruh paragraf pindah ke halaman berikutnya.
-%     Tabel juga tidak dipotong (lihat folder tables/): jika tidak muat,
-%     seluruh tabel pindah ke halaman berikutnya.
+%     Tabel (lihat folder tables/) memakai longtable: jika tidak muat di sisa
+%     halaman, sebagian baris tetap di halaman ini dan sisanya berlanjut ke
+%     halaman berikutnya dengan judul "Tabel ... (lanjutan)" dan judul kolom
+%     yang diulang. Satu baris tabel tidak pernah terpotong.
 \interlinepenalty=10000
 \clubpenalty=10000
 \widowpenalty=10000
@@ -78,17 +80,28 @@
 \floatplacement{table}{H}
 % Jarak teks/daftar ke gambar atau tabel [H] di tengah teks
 \setlength{\intextsep}{12pt plus 2pt minus 2pt}
+% Tabel panjang (longtable): rata tengah, lebar judul selebar teks, jarak
+% judul ke tabel 6pt (sama dengan tabel biasa)
+\setlength{\LTcapwidth}{\textwidth}
+\setlength{\LTpre}{6pt}
+\setlength{\LTpost}{0pt}
+\captionsetup[longtable]{skip=6pt}
 % Gambar/tabel [H] yang tidak muat di sisa halaman dipindah sendiri ke halaman
 % berikutnya; teks dan judul subbab sebelumnya TETAP di halaman ini (tidak ikut
 % turun dan tidak meninggalkan ruang kosong besar di atasnya). Aturan ini
 % dibuat eksplisit agar hasilnya sama di semua versi MiKTeX/TeX Live.
 \makeatletter
+% Sisa ruang negatif berarti paragraf sebelum gambar sudah meluap ke halaman
+% berikutnya. Dalam kasus ini TIDAK boleh \newpage (dulu menyebabkan halaman
+% hanya berisi satu paragraf lalu gambar terlempar ke halaman sesudahnya);
+% TeX sendiri akan memindah gambar jika memang tidak muat.
 \newcommand{\KP@fitorbreak}{%
   \ifdim\pagegoal<\maxdimen
     \dimen@=\pagegoal \advance\dimen@ -\pagetotal
     \dimen@ii=\ht\@currbox \advance\dimen@ii \dp\@currbox
     \advance\dimen@ii \intextsep
-    \ifdim\dimen@ii>\dimen@ \newpage\fi
+    \typeout{KP-gambar: hlm \thepage, sisa \the\dimen@, perlu \the\dimen@ii}%
+    \ifdim\dimen@>\z@ \ifdim\dimen@ii>\dimen@ \newpage\fi\fi
   \fi}
 \renewcommand\float@endH{\@endfloatbox\par
   \ifFBbuild\setbox\@currbox\float@makebox\columnwidth\fi

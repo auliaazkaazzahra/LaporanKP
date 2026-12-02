@@ -1,12 +1,18 @@
-% Tabel tidak dipotong ke halaman berikutnya: jika tidak muat di sisa halaman,
-% seluruh tabel (beserta judulnya) pindah ke halaman berikutnya.
-\begin{table}[H]
-\caption{Pembagian hak akses pengguna pada SIMS}\label{tab:hak-akses}
-\renewcommand{\arraystretch}{1.15}
-\begin{tabular}{|>{\raggedright\arraybackslash}p{3.4cm}|>{\raggedright\arraybackslash}p{8.6cm}|}
+% Tabel boleh berlanjut ke halaman berikutnya (longtable). Pada halaman
+% lanjutan, judul tabel diulang dengan keterangan "(lanjutan)" beserta
+% baris judul kolomnya.
+{\renewcommand{\arraystretch}{1.15}
+\begin{longtable}{|>{\raggedright\arraybackslash}p{3.4cm}|>{\raggedright\arraybackslash}p{8.6cm}|}
+\caption{Pembagian hak akses pengguna pada SIMS}\label{tab:hak-akses}\\
 \hline
 \textbf{\asing{Role}} & \textbf{Hak Akses} \\
 \hline
+\endfirsthead
+\caption[]{Pembagian hak akses pengguna pada SIMS (lanjutan)}\\
+\hline
+\textbf{\asing{Role}} & \textbf{Hak Akses} \\
+\hline
+\endhead
 \asing{Superadmin} & Akses penuh, termasuk pengaturan sistem dan manajemen pengguna. \\
 \hline
 \asing{Admin} & \asing{Input} dan \asing{edit} data pada seluruh modul operasional. \\
@@ -17,5 +23,4 @@
 \hline
 \asing{Viewer} & Hanya dapat melihat data dan laporan. \\
 \hline
-\end{tabular}
-\end{table}
+\end{longtable}}

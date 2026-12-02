@@ -1,12 +1,18 @@
-% Tabel tidak dipotong ke halaman berikutnya: jika tidak muat di sisa halaman,
-% seluruh tabel (beserta judulnya) pindah ke halaman berikutnya.
-\begin{table}[H]
-\caption{Tahapan pengerjaan SIMS oleh penulis}\label{tab:tahapan-sims}
-\renewcommand{\arraystretch}{1.15}
-\begin{tabular}{|>{\raggedright\arraybackslash}p{3.4cm}|>{\raggedright\arraybackslash}p{8.6cm}|}
+% Tabel boleh berlanjut ke halaman berikutnya (longtable). Pada halaman
+% lanjutan, judul tabel diulang dengan keterangan "(lanjutan)" beserta
+% baris judul kolomnya.
+{\renewcommand{\arraystretch}{1.15}
+\begin{longtable}{|>{\raggedright\arraybackslash}p{3.4cm}|>{\raggedright\arraybackslash}p{8.6cm}|}
+\caption{Tahapan pengerjaan SIMS oleh penulis}\label{tab:tahapan-sims}\\
 \hline
 \textbf{Waktu} & \textbf{Fokus Pengerjaan} \\
 \hline
+\endfirsthead
+\caption[]{Tahapan pengerjaan SIMS oleh penulis (lanjutan)}\\
+\hline
+\textbf{Waktu} & \textbf{Fokus Pengerjaan} \\
+\hline
+\endhead
 Minggu ke-3 & Pengenalan proyek, \asing{setup project} dan basis data lokal, implementasi \asing{layout} utama (\asing{header, sidebar, footer}) sesuai standar ADS. \\
 \hline
 Minggu ke-4 s.d. ke-5 & Antarmuka dan logika Modul \asing{Stakeholder Data}, membantu antarmuka Modul \asing{Engagement}. \\
@@ -19,5 +25,4 @@ Minggu ke-8 & Penyempurnaan bahasa, validasi \asing{file}, \asing{filter} status
 \hline
 Minggu ke-9 s.d. ke-10 & Perbaikan setelah \asing{merge}, pengujian dan perbaikan \asing{bug}, UAT, pengujian ulang. \\
 \hline
-\end{tabular}
-\end{table}
+\end{longtable}}

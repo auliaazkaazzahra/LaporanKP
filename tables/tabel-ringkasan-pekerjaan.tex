@@ -1,12 +1,18 @@
-% Tabel tidak dipotong ke halaman berikutnya: jika tidak muat di sisa halaman,
-% seluruh tabel (beserta judulnya) pindah ke halaman berikutnya.
-\begin{table}[H]
-\caption{Ringkasan pekerjaan selama kerja praktik}\label{tab:ringkasan-pekerjaan}
-\renewcommand{\arraystretch}{1.15}
-\begin{tabular}{|>{\raggedright\arraybackslash}p{4.1cm}|>{\raggedright\arraybackslash}p{2.5cm}|>{\raggedright\arraybackslash}p{2.4cm}|>{\raggedright\arraybackslash}p{3.2cm}|}
+% Tabel boleh berlanjut ke halaman berikutnya (longtable). Pada halaman
+% lanjutan, judul tabel diulang dengan keterangan "(lanjutan)" beserta
+% baris judul kolomnya.
+{\renewcommand{\arraystretch}{1.15}
+\begin{longtable}{|>{\raggedright\arraybackslash}p{4.1cm}|>{\raggedright\arraybackslash}p{2.5cm}|>{\raggedright\arraybackslash}p{2.4cm}|>{\raggedright\arraybackslash}p{3.2cm}|}
+\caption{Ringkasan pekerjaan selama kerja praktik}\label{tab:ringkasan-pekerjaan}\\
 \hline
 \textbf{Pekerjaan} & \textbf{Waktu} & \textbf{Sifat Pekerjaan} & \textbf{\asing{Tools}} \\
 \hline
+\endfirsthead
+\caption[]{Ringkasan pekerjaan selama kerja praktik (lanjutan)}\\
+\hline
+\textbf{Pekerjaan} & \textbf{Waktu} & \textbf{Sifat Pekerjaan} & \textbf{\asing{Tools}} \\
+\hline
+\endhead
 \asing{Redesign Dashboard Production Performance} dan Target PIS/PPP Regional 1 & Minggu ke-1 s.d. Minggu ke-3 & Individu & Figma, Power BI \\
 \hline
 Pengembangan aplikasi SIMS & Minggu ke-3 s.d. Minggu ke-10 & Tim (4 orang) & Visual Studio (.NET), SQL Server (SSMS), GitHub, Figma \\
@@ -15,5 +21,4 @@ Pengembangan aplikasi SIMS & Minggu ke-3 s.d. Minggu ke-10 & Tim (4 orang) & Vis
 \hline
 \asing{User Manual} dan TKI \asing{Equipment Integrity} Zona 4 & Minggu ke-10 & Individu & Word, Power BI \\
 \hline
-\end{tabular}
-\end{table}
+\end{longtable}}
