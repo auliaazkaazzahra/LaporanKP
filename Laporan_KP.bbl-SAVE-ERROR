@@ -1,0 +1,437 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.3 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{apa/apasortcite//global/global/global}
+    \entry{antara-2025}{online}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=ea6f8bb10d0d68d46cb1758467e2a44c}{%
+           family={{ANTARA News Riau}},
+           familyi={A\bibinitperiod}}}%
+      }
+      \strng{namehash}{ea6f8bb10d0d68d46cb1758467e2a44c}
+      \strng{fullhash}{ea6f8bb10d0d68d46cb1758467e2a44c}
+      \strng{fullhashraw}{ea6f8bb10d0d68d46cb1758467e2a44c}
+      \strng{bibnamehash}{ea6f8bb10d0d68d46cb1758467e2a44c}
+      \strng{authorbibnamehash}{ea6f8bb10d0d68d46cb1758467e2a44c}
+      \strng{authornamehash}{ea6f8bb10d0d68d46cb1758467e2a44c}
+      \strng{authorfullhash}{ea6f8bb10d0d68d46cb1758467e2a44c}
+      \strng{authorfullhashraw}{ea6f8bb10d0d68d46cb1758467e2a44c}
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{day}{26}
+      \field{month}{3}
+      \field{title}{{PHR Zona Rokan Raih Penghargaan Komunikasi dan Kehumasan}}
+      \field{year}{2025}
+      \field{dateera}{ce}
+      \verb{urlraw}
+      \verb https://riau.antaranews.com/berita/410033/phr-zona-rokan-raih-penghargaan-komunikasi-dan-kehumasan
+      \endverb
+      \verb{url}
+      \verb https://riau.antaranews.com/berita/410033/phr-zona-rokan-raih-penghargaan-komunikasi-dan-kehumasan
+      \endverb
+    \endentry
+    \entry{phe-struktur-grup}{online}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=c099be8b46d4a726f298ee5f3a14788b}{%
+           family={{PT Pertamina Hulu Energi}},
+           familyi={P\bibinitperiod}}}%
+      }
+      \strng{namehash}{c099be8b46d4a726f298ee5f3a14788b}
+      \strng{fullhash}{c099be8b46d4a726f298ee5f3a14788b}
+      \strng{fullhashraw}{c099be8b46d4a726f298ee5f3a14788b}
+      \strng{bibnamehash}{c099be8b46d4a726f298ee5f3a14788b}
+      \strng{authorbibnamehash}{c099be8b46d4a726f298ee5f3a14788b}
+      \strng{authornamehash}{c099be8b46d4a726f298ee5f3a14788b}
+      \strng{authorfullhash}{c099be8b46d4a726f298ee5f3a14788b}
+      \strng{authorfullhashraw}{c099be8b46d4a726f298ee5f3a14788b}
+      \field{extraname}{1}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{extradate}{1}
+      \field{labeldatesource}{nodate}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{{Struktur Grup PT Pertamina}}
+      \field{urlday}{26}
+      \field{urlmonth}{9}
+      \field{urlyear}{2026}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://phe.pertamina.com/id/page/struktur-grup-pt-pertamina
+      \endverb
+      \verb{url}
+      \verb https://phe.pertamina.com/id/page/struktur-grup-pt-pertamina
+      \endverb
+    \endentry
+    \entry{phe-struktur-org}{online}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=c099be8b46d4a726f298ee5f3a14788b}{%
+           family={{PT Pertamina Hulu Energi}},
+           familyi={P\bibinitperiod}}}%
+      }
+      \strng{namehash}{c099be8b46d4a726f298ee5f3a14788b}
+      \strng{fullhash}{c099be8b46d4a726f298ee5f3a14788b}
+      \strng{fullhashraw}{c099be8b46d4a726f298ee5f3a14788b}
+      \strng{bibnamehash}{c099be8b46d4a726f298ee5f3a14788b}
+      \strng{authorbibnamehash}{c099be8b46d4a726f298ee5f3a14788b}
+      \strng{authornamehash}{c099be8b46d4a726f298ee5f3a14788b}
+      \strng{authorfullhash}{c099be8b46d4a726f298ee5f3a14788b}
+      \strng{authorfullhashraw}{c099be8b46d4a726f298ee5f3a14788b}
+      \field{extraname}{2}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{extradate}{2}
+      \field{labeldatesource}{nodate}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{{Struktur Organisasi}}
+      \field{urlday}{26}
+      \field{urlmonth}{9}
+      \field{urlyear}{2026}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://phe.pertamina.com/id/page/struktur-organisasi
+      \endverb
+      \verb{url}
+      \verb https://phe.pertamina.com/id/page/struktur-organisasi
+      \endverb
+    \endentry
+    \entry{phe-2023}{online}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=c099be8b46d4a726f298ee5f3a14788b}{%
+           family={{PT Pertamina Hulu Energi}},
+           familyi={P\bibinitperiod}}}%
+      }
+      \strng{namehash}{c099be8b46d4a726f298ee5f3a14788b}
+      \strng{fullhash}{c099be8b46d4a726f298ee5f3a14788b}
+      \strng{fullhashraw}{c099be8b46d4a726f298ee5f3a14788b}
+      \strng{bibnamehash}{c099be8b46d4a726f298ee5f3a14788b}
+      \strng{authorbibnamehash}{c099be8b46d4a726f298ee5f3a14788b}
+      \strng{authornamehash}{c099be8b46d4a726f298ee5f3a14788b}
+      \strng{authorfullhash}{c099be8b46d4a726f298ee5f3a14788b}
+      \strng{authorfullhashraw}{c099be8b46d4a726f298ee5f3a14788b}
+      \field{extraname}{3}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{day}{31}
+      \field{month}{1}
+      \field{title}{{PT Pertamina Hulu Rokan Regional Sumatera Lampaui Target Produksi Migas di Tahun 2022}}
+      \field{urlday}{24}
+      \field{urlmonth}{9}
+      \field{urlyear}{2026}
+      \field{year}{2023}
+      \field{dateera}{ce}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://phe.pertamina.com/id/media/pt-pertamina-hulu-rokan-regional-sumatera-lampaui-target-produksi-migas-di-tahun-2022
+      \endverb
+      \verb{url}
+      \verb https://phe.pertamina.com/id/media/pt-pertamina-hulu-rokan-regional-sumatera-lampaui-target-produksi-migas-di-tahun-2022
+      \endverb
+    \endentry
+    \entry{phe-hsse-2025}{report}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=c099be8b46d4a726f298ee5f3a14788b}{%
+           family={{PT Pertamina Hulu Energi}},
+           familyi={P\bibinitperiod}}}%
+      }
+      \list{institution}{1}{%
+        {PT Pertamina Hulu Energi}%
+      }
+      \strng{namehash}{c099be8b46d4a726f298ee5f3a14788b}
+      \strng{fullhash}{c099be8b46d4a726f298ee5f3a14788b}
+      \strng{fullhashraw}{c099be8b46d4a726f298ee5f3a14788b}
+      \strng{bibnamehash}{c099be8b46d4a726f298ee5f3a14788b}
+      \strng{authorbibnamehash}{c099be8b46d4a726f298ee5f3a14788b}
+      \strng{authornamehash}{c099be8b46d4a726f298ee5f3a14788b}
+      \strng{authorfullhash}{c099be8b46d4a726f298ee5f3a14788b}
+      \strng{authorfullhashraw}{c099be8b46d4a726f298ee5f3a14788b}
+      \field{extraname}{4}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{{HSSE Annual Report Subholding Upstream 2024}}
+      \field{year}{2025}
+      \verb{urlraw}
+      \verb https://phe.pertamina.com/uploads/2025/09/f7c71ecf-01e5-4b33-b506-81282125ca2c.pdf
+      \endverb
+      \verb{url}
+      \verb https://phe.pertamina.com/uploads/2025/09/f7c71ecf-01e5-4b33-b506-81282125ca2c.pdf
+      \endverb
+    \endentry
+    \entry{phr-beranda}{online}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=2d7d01ac58352f6d094b4494750b40f1}{%
+           family={{PT Pertamina Hulu Rokan}},
+           familyi={P\bibinitperiod}}}%
+      }
+      \strng{namehash}{2d7d01ac58352f6d094b4494750b40f1}
+      \strng{fullhash}{2d7d01ac58352f6d094b4494750b40f1}
+      \strng{fullhashraw}{2d7d01ac58352f6d094b4494750b40f1}
+      \strng{bibnamehash}{2d7d01ac58352f6d094b4494750b40f1}
+      \strng{authorbibnamehash}{2d7d01ac58352f6d094b4494750b40f1}
+      \strng{authornamehash}{2d7d01ac58352f6d094b4494750b40f1}
+      \strng{authorfullhash}{2d7d01ac58352f6d094b4494750b40f1}
+      \strng{authorfullhashraw}{2d7d01ac58352f6d094b4494750b40f1}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{labeldatesource}{nodate}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{{Beranda}}
+      \field{urlday}{24}
+      \field{urlmonth}{9}
+      \field{urlyear}{2026}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://phr.pertamina.com/
+      \endverb
+      \verb{url}
+      \verb https://phr.pertamina.com/
+      \endverb
+    \endentry
+  \enddatalist
+  \datalist[entry]{apa/global//global/global/global}
+    \entry{antara-2025}{online}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=ea6f8bb10d0d68d46cb1758467e2a44c}{%
+           family={{ANTARA News Riau}},
+           familyi={A\bibinitperiod}}}%
+      }
+      \strng{namehash}{ea6f8bb10d0d68d46cb1758467e2a44c}
+      \strng{fullhash}{ea6f8bb10d0d68d46cb1758467e2a44c}
+      \strng{fullhashraw}{ea6f8bb10d0d68d46cb1758467e2a44c}
+      \strng{bibnamehash}{ea6f8bb10d0d68d46cb1758467e2a44c}
+      \strng{authorbibnamehash}{ea6f8bb10d0d68d46cb1758467e2a44c}
+      \strng{authornamehash}{ea6f8bb10d0d68d46cb1758467e2a44c}
+      \strng{authorfullhash}{ea6f8bb10d0d68d46cb1758467e2a44c}
+      \strng{authorfullhashraw}{ea6f8bb10d0d68d46cb1758467e2a44c}
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{day}{26}
+      \field{month}{3}
+      \field{title}{{PHR Zona Rokan Raih Penghargaan Komunikasi dan Kehumasan}}
+      \field{year}{2025}
+      \field{dateera}{ce}
+      \verb{urlraw}
+      \verb https://riau.antaranews.com/berita/410033/phr-zona-rokan-raih-penghargaan-komunikasi-dan-kehumasan
+      \endverb
+      \verb{url}
+      \verb https://riau.antaranews.com/berita/410033/phr-zona-rokan-raih-penghargaan-komunikasi-dan-kehumasan
+      \endverb
+    \endentry
+    \entry{phe-struktur-grup}{online}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=c099be8b46d4a726f298ee5f3a14788b}{%
+           family={{PT Pertamina Hulu Energi}},
+           familyi={P\bibinitperiod}}}%
+      }
+      \strng{namehash}{c099be8b46d4a726f298ee5f3a14788b}
+      \strng{fullhash}{c099be8b46d4a726f298ee5f3a14788b}
+      \strng{fullhashraw}{c099be8b46d4a726f298ee5f3a14788b}
+      \strng{bibnamehash}{c099be8b46d4a726f298ee5f3a14788b}
+      \strng{authorbibnamehash}{c099be8b46d4a726f298ee5f3a14788b}
+      \strng{authornamehash}{c099be8b46d4a726f298ee5f3a14788b}
+      \strng{authorfullhash}{c099be8b46d4a726f298ee5f3a14788b}
+      \strng{authorfullhashraw}{c099be8b46d4a726f298ee5f3a14788b}
+      \field{extraname}{1}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{extradate}{1}
+      \field{labeldatesource}{nodate}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{{Struktur Grup PT Pertamina}}
+      \field{urlday}{26}
+      \field{urlmonth}{9}
+      \field{urlyear}{2026}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://phe.pertamina.com/id/page/struktur-grup-pt-pertamina
+      \endverb
+      \verb{url}
+      \verb https://phe.pertamina.com/id/page/struktur-grup-pt-pertamina
+      \endverb
+    \endentry
+    \entry{phe-struktur-org}{online}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=c099be8b46d4a726f298ee5f3a14788b}{%
+           family={{PT Pertamina Hulu Energi}},
+           familyi={P\bibinitperiod}}}%
+      }
+      \strng{namehash}{c099be8b46d4a726f298ee5f3a14788b}
+      \strng{fullhash}{c099be8b46d4a726f298ee5f3a14788b}
+      \strng{fullhashraw}{c099be8b46d4a726f298ee5f3a14788b}
+      \strng{bibnamehash}{c099be8b46d4a726f298ee5f3a14788b}
+      \strng{authorbibnamehash}{c099be8b46d4a726f298ee5f3a14788b}
+      \strng{authornamehash}{c099be8b46d4a726f298ee5f3a14788b}
+      \strng{authorfullhash}{c099be8b46d4a726f298ee5f3a14788b}
+      \strng{authorfullhashraw}{c099be8b46d4a726f298ee5f3a14788b}
+      \field{extraname}{2}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{extradate}{2}
+      \field{labeldatesource}{nodate}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{{Struktur Organisasi}}
+      \field{urlday}{26}
+      \field{urlmonth}{9}
+      \field{urlyear}{2026}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://phe.pertamina.com/id/page/struktur-organisasi
+      \endverb
+      \verb{url}
+      \verb https://phe.pertamina.com/id/page/struktur-organisasi
+      \endverb
+    \endentry
+    \entry{phe-2023}{online}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=c099be8b46d4a726f298ee5f3a14788b}{%
+           family={{PT Pertamina Hulu Energi}},
+           familyi={P\bibinitperiod}}}%
+      }
+      \strng{namehash}{c099be8b46d4a726f298ee5f3a14788b}
+      \strng{fullhash}{c099be8b46d4a726f298ee5f3a14788b}
+      \strng{fullhashraw}{c099be8b46d4a726f298ee5f3a14788b}
+      \strng{bibnamehash}{c099be8b46d4a726f298ee5f3a14788b}
+      \strng{authorbibnamehash}{c099be8b46d4a726f298ee5f3a14788b}
+      \strng{authornamehash}{c099be8b46d4a726f298ee5f3a14788b}
+      \strng{authorfullhash}{c099be8b46d4a726f298ee5f3a14788b}
+      \strng{authorfullhashraw}{c099be8b46d4a726f298ee5f3a14788b}
+      \field{extraname}{3}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{day}{31}
+      \field{month}{1}
+      \field{title}{{PT Pertamina Hulu Rokan Regional Sumatera Lampaui Target Produksi Migas di Tahun 2022}}
+      \field{urlday}{24}
+      \field{urlmonth}{9}
+      \field{urlyear}{2026}
+      \field{year}{2023}
+      \field{dateera}{ce}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://phe.pertamina.com/id/media/pt-pertamina-hulu-rokan-regional-sumatera-lampaui-target-produksi-migas-di-tahun-2022
+      \endverb
+      \verb{url}
+      \verb https://phe.pertamina.com/id/media/pt-pertamina-hulu-rokan-regional-sumatera-lampaui-target-produksi-migas-di-tahun-2022
+      \endverb
+    \endentry
+    \entry{phe-hsse-2025}{report}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=c099be8b46d4a726f298ee5f3a14788b}{%
+           family={{PT Pertamina Hulu Energi}},
+           familyi={P\bibinitperiod}}}%
+      }
+      \list{institution}{1}{%
+        {PT Pertamina Hulu Energi}%
+      }
+      \strng{namehash}{c099be8b46d4a726f298ee5f3a14788b}
+      \strng{fullhash}{c099be8b46d4a726f298ee5f3a14788b}
+      \strng{fullhashraw}{c099be8b46d4a726f298ee5f3a14788b}
+      \strng{bibnamehash}{c099be8b46d4a726f298ee5f3a14788b}
+      \strng{authorbibnamehash}{c099be8b46d4a726f298ee5f3a14788b}
+      \strng{authornamehash}{c099be8b46d4a726f298ee5f3a14788b}
+      \strng{authorfullhash}{c099be8b46d4a726f298ee5f3a14788b}
+      \strng{authorfullhashraw}{c099be8b46d4a726f298ee5f3a14788b}
+      \field{extraname}{4}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{{HSSE Annual Report Subholding Upstream 2024}}
+      \field{year}{2025}
+      \verb{urlraw}
+      \verb https://phe.pertamina.com/uploads/2025/09/f7c71ecf-01e5-4b33-b506-81282125ca2c.pdf
+      \endverb
+      \verb{url}
+      \verb https://phe.pertamina.com/uploads/2025/09/f7c71ecf-01e5-4b33-b506-81282125ca2c.pdf
+      \endverb
+    \endentry
+    \entry{phr-beranda}{online}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=2d7d01ac58352f6d094b4494750b40f1}{%
+           family={{PT Pertamina Hulu Rokan}},
+           familyi={P\bibinitperiod}}}%
+      }
+      \strng{namehash}{2d7d01ac58352f6d094b4494750b40f1}
+      \strng{fullhash}{2d7d01ac58352f6d094b4494750b40f1}
+      \strng{fullhashraw}{2d7d01ac58352f6d094b4494750b40f1}
+      \strng{bibnamehash}{2d7d01ac58352f6d094b4494750b40f1}
+      \strng{authorbibnamehash}{2d7d01ac58352f6d094b4494750b40f1}
+      \strng{authornamehash}{2d7d01ac58352f6d094b4494750b40f1}
+      \strng{authorfullhash}{2d7d01ac58352f6d094b4494750b40f1}
+      \strng{authorfullhashraw}{2d7d01ac58352f6d094b4494750b40f1}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{labeldatesource}{nodate}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{{Beranda}}
+      \field{urlday}{24}
+      \field{urlmonth}{9}
+      \field{urlyear}{2026}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://phr.pertamina.com/
+      \endverb
+      \verb{url}
+      \verb https://phr.pertamina.com/
+      \endverb
+    \endentry
+  \enddatalist
+\endrefsection
+\endinput
+

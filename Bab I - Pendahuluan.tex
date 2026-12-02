@@ -1,30 +1,38 @@
-\cleardoublepage % memastikan bab baru dimulai di halaman ganjil (kanan)
+\cleardoublepage
 \chapter{PENDAHULUAN}
 \label{chap:pendahuluan}
-% --- Latar Belakang ---
-\section{Latar Belakang}
-\label{sec:latar_belakang}
-Tuliskanlah latar belakang dari pelaksanaan kerja praktik (KP) di perusahaan dan substansi yang digeluti berkaitan dengan tujuan, misi, visi atau fungsi perusahaan. Jelaskan pula alasan mengapa perusahaan tersebut dipilih sebagai tempat pelaksanaan kerja praktik.
 
-Untuk menuliskan paragraf berikutnya berikan jarak seperti contoh pada template ini. Sebuah paragraf hendaknya mengandung satu pokok pikiran dan beberapa kalimat gagasan pendukung.
-Paragraf berikutnya dapat dituliskan di sini. Pastikan setiap paragraf memiliki kesatuan ide yang jelas dan mendukung topik utama dari latar belakang kerja praktik ini.
+\section{Latar Belakang}
+\label{sec:latar-belakang}
+PT Pertamina Hulu Rokan (PHR)\label{sk:phr} merupakan anak perusahaan PT Pertamina Hulu Energi di bawah Subholding Upstream yang bergerak di bidang hulu minyak dan gas bumi di Wilayah Kerja Regional 1 Sumatera, terbentang dari Aceh hingga Sumatera Selatan dengan luas wilayah kerja mencapai 71.590 km². PHR berdiri sejak 20 Desember 2018 dan menjadi salah satu produsen migas utama di Indonesia, menyumbang sepertiga dari total produksi minyak Subholding Upstream Pertamina. Kontribusi ini sejalan dengan visi dan misi perusahaan dalam mendukung ketahanan energi nasional melalui pengelolaan hulu migas yang berkelanjutan \autocite{phr-beranda}.
+
+Dalam mendukung operasional, Divisi \asing{Information Technology} (IT)\label{sk:it}-\asing{Upstream Application} PHR berperan menyediakan sistem pendukung keputusan. Namun, evaluasi menunjukkan perlunya penyederhanaan antarmuka pada \asing{dashboard} eksisting, seperti \asing{Production Performance} dan Target PIS/PPP\label{sk:pis} Regional 1, agar informasi yang disajikan lebih ringkas, fokus, dan intuitif bagi pengguna. Selain tantangan pada visualisasi data produksi, pengelolaan data pemangku kepentingan (\asing{stakeholder}) di Regional 1 saat ini masih berjalan manual berbasis SharePoint. Tersebarnya data pada platform ini menyulitkan koordinasi dan pemantauan yang terintegrasi. Kondisi ini melatarbelakangi urgensi pengembangan sebuah sistem manajemen baru, yaitu \asing{Stakeholder Information Management System} (SIMS)\label{sk:sims}.
+
+Penulis memilih PT Pertamina Hulu Rokan sebagai tempat pelaksanaan kerja praktik karena perusahaan ini memberikan kesempatan untuk terlibat langsung dalam proyek pengembangan sistem informasi berskala perusahaan pada industri hulu migas, sekaligus menerapkan pengetahuan dan keterampilan Sistem dan Teknologi Informasi yang diperoleh selama perkuliahan pada permasalahan nyata di dunia kerja.
 
 \section{Tempat dan Waktu Pelaksanaan}
-\label{sec:tempat_waktu}
-Tuliskan nama perusahaan tempat pelaksanaan kerja praktik beserta alamat lengkapnya. Jelaskan juga periode pelaksanaan kerja praktik, termasuk tanggal mulai dan tanggal selesai.
+\label{sec:tempat-waktu}
+Kerja praktik dilaksanakan di PT Pertamina Hulu Rokan (PHR), RDTX Place Lantai 43, pada Divisi \asing{Information Technology} (IT)-\asing{Upstream Application}. Kerja praktik berlangsung pada 22 Juni 2026 hingga 31 Agustus 2026, dengan jam kerja pukul 07.00--16.00 WIB\label{sk:wib} dari hari Senin hingga Jumat. Pelaksanaan kerja dilakukan secara \asing{Work From Office} (WFO)\label{sk:wfo} pada hari Senin hingga Kamis dan \asing{Work From Home} (WFH)\label{sk:wfh} pada hari Jumat.
 
 \section{Ruang Lingkup Kerja Praktik}
-Tuliskan ruang lingkup kerja praktik yang dikerjakan di perusahaan, termasuk bidang atau area kerja yang menjadi fokus utama selama pelaksanaan KP. Jelaskan juga tugas-tugas atau proyek-proyek spesifik yang ditangani selama kerja praktik berlangsung.
-Deskripsi pekerjaan yang lengkap dapat dijelaskan di Bab \ref{chap:judul-pekerjaan}.
+\label{sec:ruang-lingkup}
+Ruang lingkup pekerjaan yang dilaksanakan selama kerja praktik meliputi tiga bidang utama, yaitu:
+\begin{itemize}
+    \item \asing{Redesign Dashboard} Power BI, mencakup \asing{Dashboard Production Performance} Regional 1 (2026) dan \asing{Dashboard} Target PIS/PPP Regional 1;
+    \item Pengembangan Aplikasi \asing{Stakeholder Information Management System} (SIMS), mencakup Modul \asing{Stakeholder Data}, Modul \asing{Sponsorship \& Donation Reconciliation}, dan Modul \asing{Approval}, beserta modul pendukung lainnya seperti \asing{Issue}, \asing{Engagement Activity}, dan \asing{Master Data}; dan
+    \item Penyusunan \asing{User Manual} dan Tata Kerja Individu (TKI)\label{sk:tki} untuk \asing{Integrated Production Operations Dashboard} (i-POD)\label{sk:ipod} dan \asing{Equipment Integrity} Zona 4.
+\end{itemize}
+
+Perangkat dan \asing{tools} yang digunakan selama pelaksanaan pekerjaan meliputi Figma untuk perancangan antarmuka, Power BI untuk pengembangan \asing{dashboard}, Visual Studio dan SQL Server Management Studio (SSMS)\label{sk:ssms} untuk pengembangan aplikasi SIMS, GitHub untuk \asing{version control}, serta Excel dan Word untuk dokumentasi. Deskripsi lengkap dari setiap pekerjaan dijelaskan pada Bab~\ref{chap:pekerjaan}.
 
 \section{Sistematika Penulisan}
-Tuliskan sistematika penulisan laporan kerja praktik ini. Jelaskan secara singkat isi dari setiap bab yang ada dalam laporan ini, sehingga pembaca dapat memahami struktur dan alur penyajian laporan kerja praktik secara keseluruhan.
-Misalnya:
+\label{sec:sistematika}
+Sistematika penulisan laporan kerja praktik ini adalah sebagai berikut:
 \begin{itemize}
-    \item Bab I Pendahuluan: Berisi latar belakang, tempat dan waktu pelaksanaan, ruang lingkup kerja praktik, dan sistematika penulisan laporan.
-    \item Bab II Organisasi dan Lingkungan Kerja Praktik: Menjelaskan profil perusahaan, struktur organisasi, dan lingkungan kerja di perusahaan tempat pelaksanaan kerja praktik.
-    \item Bab III Deskripsi Pekerjaan: Menguraikan tugas-tugas dan proyek yang dikerjakan selama kerja praktik.
-    \item Bab IV Penutup: Menyajikan ringkasan hasil kerja praktik dan pengalaman yang diperoleh.
-    \item Lampiran: Berisi dokumen pendukung seperti foto, diagram, atau data lain yang relevan dengan kerja praktik.
+    \item \textbf{Bab I Pendahuluan}, berisi latar belakang, tempat dan waktu pelaksanaan, ruang lingkup kerja praktik, dan sistematika penulisan laporan.
+    \item \textbf{Bab II Organisasi atau Lingkungan Kerja Praktik}, menjelaskan profil perusahaan, struktur organisasi, unit kerja, dan lingkungan kerja di PT Pertamina Hulu Rokan.
+    \item \textbf{Bab III \asing{Redesign Dashboard} Operasional dan Pengembangan Aplikasi SIMS}, menguraikan tahapan dan hasil pekerjaan \asing{redesign dashboard} Power BI, pengembangan aplikasi SIMS, penyusunan \asing{User Manual} dan TKI, kegiatan pendukung, tindakan profesional serta kendala dan solusi yang dihadapi.
+    \item \textbf{Bab IV Penutup}, menyajikan rangkuman pelaksanaan dan hasil pekerjaan, evaluasi diri, saran, serta ucapan terima kasih.
+    \item \textbf{Daftar Pustaka}, berisi sumber-sumber yang digunakan sebagai referensi dalam penyusunan laporan kerja praktik.
+    \item \textbf{Lampiran}, berisi log aktivitas dan dokumentasi pelaksanaan kerja praktik.
 \end{itemize}
-Pastikan setiap bab dijelaskan secara singkat namun jelas agar pembaca dapat memahami isi laporan kerja praktik secara keseluruhan.

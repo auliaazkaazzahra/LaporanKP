@@ -1,5 +1,14 @@
 \cleardoublepage
-\renewcommand{\cftloftitlefont}{\hfill\large\bfseries\MakeUppercase}
-\renewcommand{\cftafterloftitle}{\hfill}
-\listoffigures
+% Judul DAFTAR ... di tengah halaman. Perataan tengah diletakkan langsung di
+% dalam nama judul (\hfill kiri dan kanan pada baris yang sama) sehingga
+% berfungsi di tocloft lama maupun tocloft v3 (MiKTeX 2026). Jangan menaruh
+% perintah yang mengambil argumen (\MakeUppercase, \makebox) di akhir
+% \cftloftitlefont, dan jangan mengubah \cftloftitlename (di tocloft v3 isinya
+% nama perintah judul, bukan teks judul); cukup ubah \list...name di bawah.
+\renewcommand{\cftloftitlefont}{\large\bfseries}
+\renewcommand{\listfigurename}{\hfill DAFTAR GAMBAR\hfill\null}
+\renewcommand{\cftafterloftitle}{}
+% Lebar nomor gambar diperlebar agar "III.10" tidak menempel dengan judulnya
+\setlength{\cftfignumwidth}{3em}
 \addcontentsline{toc}{chapter}{DAFTAR GAMBAR}
+\listoffigures

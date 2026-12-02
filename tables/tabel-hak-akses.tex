@@ -1,0 +1,21 @@
+% Tabel tidak dipotong ke halaman berikutnya: jika tidak muat di sisa halaman,
+% seluruh tabel (beserta judulnya) pindah ke halaman berikutnya.
+\begin{table}[H]
+\caption{Pembagian hak akses pengguna pada SIMS}\label{tab:hak-akses}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabular}{|>{\raggedright\arraybackslash}p{3.4cm}|>{\raggedright\arraybackslash}p{8.6cm}|}
+\hline
+\textbf{\asing{Role}} & \textbf{Hak Akses} \\
+\hline
+\asing{Superadmin} & Akses penuh, termasuk pengaturan sistem dan manajemen pengguna. \\
+\hline
+\asing{Admin} & \asing{Input} dan \asing{edit} data pada seluruh modul operasional. \\
+\hline
+\asing{Reviewer} & Meninjau pengajuan sebelum tahap \asing{approval}. \\
+\hline
+\asing{Approver} & Menyetujui atau menolak pengajuan pada tahap akhir. \\
+\hline
+\asing{Viewer} & Hanya dapat melihat data dan laporan. \\
+\hline
+\end{tabular}
+\end{table}

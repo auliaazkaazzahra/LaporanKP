@@ -1,0 +1,21 @@
+% Tabel tidak dipotong ke halaman berikutnya: jika tidak muat di sisa halaman,
+% seluruh tabel (beserta judulnya) pindah ke halaman berikutnya.
+\begin{table}[H]
+\caption{Kendala dan solusi selama kerja praktik}\label{tab:kendala-solusi}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabular}{|>{\raggedright\arraybackslash}p{0.8cm}|>{\raggedright\arraybackslash}p{5.3cm}|>{\raggedright\arraybackslash}p{5.7cm}|}
+\hline
+\textbf{No} & \textbf{Kendala} & \textbf{Solusi} \\
+\hline
+1 & Belum memahami istilah bisnis hulu migas seperti LPO, AFE, dan PIS/PPP. & Mengikuti \asing{Introduction Petroleum Engineering} dan mempelajari Buku Tahunan 2025 \asing{Production Performance} yang ditugaskan mentor, dan bertanya langsung kepada mentor. \\
+\hline
+2 & Belum terbiasa dengan ritme \asing{sprint} dan standar kode tim, sehingga sebagian kode harus ditulis ulang. & Merapikan kode pada lapisan \asing{Abstraction, Infrastructure, Entity Framework}, dan \asing{Web} dengan mengacu pada kode tim yang sudah sesuai standar. \\
+\hline
+3 & Perbedaan \asing{mockup user} dan desain Figma serta \asing{Master Data} yang belum terdefinisi menyebabkan pekerjaan berulang. & Mengonfirmasi setiap arahan pada \asing{daily scrum} sebelum dikerjakan dan menunjukkan hasil kerja secara berkala. \\
+\hline
+4 & \asing{Error} setelah \asing{merge} akibat perbedaan implementasi antar modul, termasuk data yang tidak terhubung ke basis data. & Memperbaiki \asing{workflow}, tampilan, dan koneksi data yang terdampak, lalu melakukan pengujian berkala setelah setiap perbaikan. \\
+\hline
+5 & Banyaknya masukan \asing{user} pada \asing{checkpoint} dan UAT. & Mencatat masukan per modul, membagi tindak lanjut sesuai tanggung jawab anggota tim, lalu menguji ulang hasil perbaikan. \\
+\hline
+\end{tabular}
+\end{table}

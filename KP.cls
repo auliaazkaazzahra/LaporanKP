@@ -35,7 +35,7 @@
 % ----------------------------------------------------------------
 \RequirePackage[utf8]{inputenc}     % for UTF-8 encoding
 \RequirePackage{fontspec}           % for font selection
-\RequirePackage[indonesian]{babel}  % untuk bahasa Indonesia
+\RequirePackage[english,indonesian]{babel}  % bahasa utama Indonesia (terakhir); english dimuat agar biblatex-apa tidak error
 \RequirePackage{csquotes}           % for context-sensitive quotation facilities
 \RequirePackage{setspace}           % for line spacing
 \RequirePackage{graphicx}           % for images

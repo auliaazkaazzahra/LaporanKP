@@ -1,228 +1,205 @@
 \cleardoublepage
-\chapter{JUDUL PEKERJAAN}
-\label{chap:judul-pekerjaan}
-Bab ini membahas tahapan dan dinamika pelaksanaan pekerjaan di tempat kerja praktik. Ada beberapa jenis pekerjaan yang mungkin dilakukan oleh mahasiswa pada saat KP, misalnya:
-\begin{enumerate}[1.]
-    \item Pekerjaan penyelesaian suatu proyek atau pembuatan produk. Jenis pekerjaan seperti ini biasanya diberikan oleh perusahaan. Proyek atau produk yang dikerjakan dapat lebih dari satu macam. Untuk jenis pekerjaan seperti ini, ceritakan proses atau tahapan pekerjaan, kegiatan profesionalisme yang dilakukan, kegiatan-kegiatan sampingan, masalah, tantangan, keputusan-keputusan yang diambil, konflik, dan sebagainya selama proses penyelesaian proyek atau produk.
-    \item Pekerjaan yang tidak tetap dan dapat berubah setiap hari atau setiap saat tergantung kebutuhan saat itu. Laporkan kegiatan harian ini, termasuk tugas, dinamika, masalah, dan solusi penyelesaian masalah harian tersebut. Bahkan, jelaskan juga jika ada pekerjaan yang tidak berhubungan dengan bidang studi sekalipun, seperti tugas administrasi, mengikuti rapat, hingga presentasi atau studi.
-    \item Pekerjaan yang inisiasinya dari mahasiswa.Jelaskan semua proses pekerjaan ini sejak inisiasi hingga penyelesaiannya, termasuk motivasi, masalah, keputusan-keputusan profesional yang diambil, interaksi dengan pemangku kepentingan, dan lain-lain.
-    \item Jenis pekerjaan lainnya yang relevan dengan konteks kerja praktik.
-\end{enumerate}
-Dalam bab ini, jelaskan secara rinci mengenai pekerjaan yang dilakukan selama kerja praktik. Mulailah dengan gambaran umum tentang jenis pekerjaan yang dilakukan, kemudian uraikan secara detail setiap tugas atau proyek yang dikerjakan.
-Usahakan penjelasan disertai dengan ilustrasi atau foto agar pembaca memiliki gambaran tentang jenis pekerjaan yang dilakukan dan lingkungan kerjanya. Sampaikan tindakan-tindakan profesional dan etika profesi yang dijalani saat KP. Pembagian subbab dibebaskan, tidak kaku, tergantung kompleksitas penjelasan. 
+\chapter[REDESIGN DASHBOARD OPERASIONAL DAN PENGEMBANGAN APLIKASI SIMS]{\asing{REDESIGN DASHBOARD} OPERASIONAL DAN\\PENGEMBANGAN APLIKASI SIMS}
+\label{chap:pekerjaan}
 
-\section{Penulisan referensi}
-Jika ada referensi yang digunakan dalam penulisan laporan ini, cantumkan referensi tersebut dengan benar menggunakan \texttt{biblatex} sesuai dengan contoh penulisan kutipan dan daftar pustaka yang telah disediakan dalam templat ini.
-Sebagai contoh, pada paragraf berikut ini terdapat kutipan dari dua referensi yang berbeda \autocite{laudon2020, pressman2019}. 
-Ada dua format penulisan sitasi yang dapat digunakan, yaitu format naratif dan format parentetik.
-Contoh penulisan kutipan dengan format naratif adalah sebagai berikut:
-\begin{displayquote}
-Menurut \textcite{laudon2020}, sistem informasi adalah kombinasi dari teknologi informasi dan aktivitas orang yang menggunakan teknologi tersebut untuk mendukung operasi dan manajemen organisasi.
-\end{displayquote}
-Contoh penulisan kutipan dengan format parentetik adalah sebagai berikut:
-\begin{displayquote}
-    Sistem informasi merupakan kombinasi dari teknologi informasi dan aktivitas orang yang menggunakan teknologi tersebut untuk mendukung operasi dan manajemen organisasi \autocite{laudon2020}.
-\end{displayquote}
+Bab ini menguraikan pekerjaan yang dilaksanakan penulis selama kerja praktik di Divisi \asing{Information Technology} (IT)-\asing{Upstream Application} PT Pertamina Hulu Rokan yang berlangsung selama sepuluh minggu, mulai dari 22 Juni hingga 31 Agustus 2026. Uraian disusun berdasarkan proses pengerjaan, mulai dari pemahaman kebutuhan, perancangan, pengembangan, pengujian, hingga penyerahan hasil kepada \asing{user}, termasuk dinamika, keputusan, dan kendala yang dihadapi. Selain pekerjaan utama, bab ini juga memuat kegiatan pendukung yang diikuti penulis serta tindakan profesional yang dijalankan selama kerja praktik. Waktu pelaksanaan setiap pekerjaan dinyatakan dalam minggu ke-$n$, dengan minggu ke-1 dimulai pada 22 Juni 2026.
 
-\section{Penulisan Gambar, Tabel, Rumus, dan Kode Program}
-Berikut adalah beberapa contoh penulisan gambar, tabel, rumus, dan kode program yang sesuai dengan format penulisan tugas akhir.
-\subsection{Penulisan Gambar}
-Contoh gambar dapat dilihat pada Gambar \ref{fig:jaringan} dan Gambar \ref{fig:jaringan2}.
-Secara vertikal, gambar biasanya diletakkan di bagian atas halaman (\textit{top}) atau di bagian bawah halaman (\textit{bottom}).
-Gambar tidak harus diletakkan tepat di tempat gambar tersebut disebutkan pertama kali dalam teks,
-tetapi dapat diletakkan di halaman berikutnya jika tidak muat di halaman yang sama. Pada contoh ini, kedua gambar diletakkan di bagian atas halaman 
-menggunakan opsi \texttt{[t]} pada lingkungan \texttt{figure}, namun pada halaman yang berbeda, meskipun disebutkan di halaman yang sama akibat ruang yang terbatas. 
+% ============================================================
+\section{Gambaran Umum Pekerjaan}
+\label{sec:gambaran-umum}
+Pekerjaan diberikan oleh mentor dan tercatat dalam \asing{Internship Work Plan}, yang memuat rincian penugasan serta progres \asing{milestone} setiap bulan sebagaimana ditunjukkan pada \lampgbr{fig:workplan}{A}. Secara garis besar, pekerjaan terbagi menjadi tiga, yaitu \asing{redesign dashboard} Power BI, pengembangan aplikasi SIMS secara berkelompok, serta penyusunan \asing{User Manual} dan TKI. Pekerjaan tersebut berjalan saling tumpang tindih, sebagaimana dirangkum pada Tabel~\ref{tab:ringkasan-pekerjaan}.
 
-Penyebutan judul gambar dalam teks menggunakan perintah \texttt{ref}, misalnya Gambar \texttt{\\ref\{fig:jaringan\}}.
-Gunakan huruf kapital pada kata "Gambar" saat menyebutkan gambar dalam teks.
+\input{tables/tabel-ringkasan-pekerjaan.tex}
 
-\begin{figure}[t] % pilihan opsi yang disarankan: t = top, b = bottom, h = here
-  \caption{Contoh peletakan gambar di bagian atas halaman} 
-	\label{fig:jaringan}
-    	\includegraphics[width=0.7\textwidth]{images/gambar1.png}
+% ============================================================
+\section{\asing{Redesign Dashboard} Power BI}
+\label{sec:redesign}
+Sebelum mengerjakan \asing{redesign}, penulis perlu memahami istilah bisnis hulu migas pada \asing{dashboard}, seperti \asing{Lost Production Opportunity} (LPO)\label{sk:lpo}, \asing{Authorization for Expenditure} (AFE)\label{sk:afe}, dan PIS/PPP. Pemahaman ini diperoleh melalui sesi \asing{Introduction Petroleum Engineering} serta tugas dari mentor untuk mempelajari Buku Tahunan 2025 \asing{Production Performance} Regional 1. Mentor kemudian menjelaskan pengguna dan kebutuhan setiap \asing{dashboard}, dengan tujuan utama menyederhanakan tata letak agar informasi lebih ringkas dan mudah dinavigasi. Sesi pembahasan tugas \asing{redesign} bersama mentor tersebut didokumentasikan pada \lampgbr{fig:b2}{B}.
+
+\subsection{\asing{Dashboard Production Performance} Regional 1 (2026)}
+\label{subsec:production-performance}
+\asing{Dashboard} ini memantau realisasi produksi minyak dan gas Regional 1 secara harian, bulanan, dan tahunan terhadap target, serta potensi LPO. Pada tampilan lama (Gambar~\ref{fig:pp-sebelum}), menu seperti \asing{Monthly}, \asing{Monthly} BC, \asing{Monthly} AC, PROMAN, dan LPO ditampilkan terpisah dalam \asing{grid} yang padat.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\textwidth]{images/bab3/pp-sebelum.png}
+    \caption{Tampilan \asing{Dashboard Production Performance} Regional 1 sebelum \asing{redesign}}
+    \label{fig:pp-sebelum}
 \end{figure}
 
-Gambar, grafik, atau ilustrasi harus memiliki keterangan atau judul (\textit{caption}) yang menjelaskan isi gambar tersebut. 
-Secara horisontal, gambar dan judulnya diposisikan di tengah. Nomor gambar tidak diakhiri tanda baca.
-Judul gambar diletakkan di bawah gambar dan ditulis dengan huruf kecil kecuali huruf pertama pada kalimat judul. 
-Kalimat judul yang panjang dapat ditulis dalam beberapa baris seperti pada Gambar \ref{fig:jaringan2}.
+Pada minggu ke-1, atas permintaan \asing{user} agar navigasi lebih efisien, penulis mengelompokkan ulang menu yang berkaitan menjadi kategori \asing{Monthly}, \asing{Monthly} BC-AC, LPO, dan FTG\label{sk:ftg}. Setelah di-\asing{review}, mentor meminta agar menu lebih mudah terlihat, sehingga pada minggu ke-2 penulis menambahkan \asing{hover button} dan pada minggu ke-3 menyempurnakan tampilannya. Proses pengerjaan \asing{redesign} pada Power BI didokumentasikan pada \lampgbr{fig:b7}{B}. Hasil akhir ditunjukkan pada Gambar~\ref{fig:pp-sesudah}.
 
-Ukuran gambar yang ditampilkan dapat diatur dengan mengubah nilai \textit{width} dalam sintaks \textit{includegraphics}. 
-Gambar \ref{fig:jaringan} memiliki lebar 70\% dari lebar teks, sedangkan Gambar \ref{fig:jaringan2} memiliki lebar 90\% dari lebar teks.
- 
-
-\begin{figure}[t] 
-  \caption{Contoh peletakan gambar dengan judul yang panjang sehingga ditulis dalam beberapa baris} 
-	\label{fig:jaringan2}
-    	\includegraphics[width=0.9\textwidth]{images/gambar1.png}
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\textwidth]{images/bab3/pp-sesudah.png}
+    \caption{Tampilan \asing{Dashboard Production Performance} Regional 1 setelah \asing{redesign}}
+    \label{fig:pp-sesudah}
 \end{figure}
 
-Pastikan gambar yang digunakan memiliki resolusi yang cukup tinggi agar tidak pecah atau buram saat dicetak. 
-Gambar umumnya tidak tajam dan tulisan tidak jelas atau kabur jika gambar tersebut:
-\begin{enumerate}[a.]
-  \item diperoleh dari hasil cropping pada suatu halaman buku atau situs web;
-  \item hasil pembesaran gambar yang gambar aslinya sebenarnya berukuran kecil; atau
-  \item disimpan dalam resolusi kecil
-\end{enumerate}
-Ketidakjelasan gambar ini dapat dilihat pada garis-garis diagram yang tidak tegas dan tulisan-tulisan dalam gambar yang tampak kabur dan kurang jelas terbaca.
+\subsection{\asing{Dashboard} Target PIS/PPP Regional 1}
+\label{subsec:pis-ppp}
+\asing{Dashboard} ini memantau progres administrasi proyek Regional 1 (WK\label{sk:wk} PEP\label{sk:pep}) dari tahap AFE hingga status PIS/PPP, termasuk status proyek dan nilai investasi. Pada tampilan lama (Gambar~\ref{fig:pis-sebelum}), indikator utama tersebar tanpa hierarki visual yang jelas.
 
-Untuk mendapatkan gambar yang tidak kabur (\textit{blur}), langkah-langkah berikut dapat digunakan:
-\begin{enumerate}[(a)]
-\item Hindari \textit{screenshot}. Gambar yang didapat di suatu pustaka atau referensi sebaiknya digambar ulang (tidak perlu sama persis), misalnya menggunakan PowerPoint, Canva, Figma, draw.io, atau yang lainnya.
-\item Jika diagram atau ilustrasi digambar menggunakan draw.io, saat gambar disimpan ke format PNG atau JPG (\textit{export as}), lakukan \textit{zoom} ke minimal 300\% (\textit{the default value is} 100\%). 
-\item Jika diagram digambar dengan menggunakan \texttt{PowerPoint} atau aplikasi yang mengolah gambar vektor lainnya, gambar dapat langsung disimpan asalkan resolusinya tinggi.
-\end{enumerate}
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\textwidth]{images/bab3/pis-sebelum.png}
+    \caption{Tampilan \asing{Dashboard} Target PIS/PPP Regional 1 sebelum \asing{redesign}}
+    \label{fig:pis-sebelum}
+\end{figure}
 
-\subsection{Penulisan Tabel}
-Format penulisan tabel hampir sama dengan format penulisan gambar. Bedanya adalah judul tabel diletakkan di atas tabel, bukan di bawah tabel seperti pada gambar.
-Ada tabel yang bisa dimuat dalam satu halaman (tabel pendek) dan ada tabel panjang yang yang tidak muat dalam satu halaman. Kedua jenis tabel tersebut disusun dengan cara yang berbeda.
-Jika tabel sangat panjang, gunakan paket \textit{longtable} untuk membuat tabel yang dapat terpotong ke halaman berikutnya.
-Namun, jika tabel dapat dimuat dalam satu halaman, gunakan lingkungan \textit{table} biasa, tidak menggunakan \textit{longtable}.
-Usahakan tabel dapat ditulis dalam satu halaman, tidak terpotong ke halaman berikutnya, jika memungkinkan.
+Pada minggu ke-2, penulis mengelompokkan indikator utama (\asing{Total Work Plans}, \asing{Total AFE Value}, \asing{Completed AFE}, dan \asing{Ready to PIS}) ke dalam \asing{summary card} di bagian atas agar angka terpenting langsung terlihat. Di bawahnya ditampilkan \asing{donut chart} dan \asing{bar chart} untuk status pekerjaan, status PIS, dan distribusi AFE per \asing{field}, diikuti tabel detail proyek (Gambar~\ref{fig:pis-sesudah}).
 
-\subsubsection{Penulisan Tabel Pendek}
-Contoh tabel pendek dapat dilihat pada Tabel \ref{tab:tabel1}, \ref{tab:tabel2}, dan \ref{tab:tabel3}. 
-Pada kedua table ini, tabel dan judulnya diposisikan di tengah secara horisontal dan 
-judul tabel diletakkan di atas tabel. Secara vertikal, tabel sebaiknya diletakkan di bagian atas atau bawah halaman.
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\textwidth]{images/bab3/pis-sesudah.png}
+    \caption{Tampilan \asing{Dashboard} Target PIS/PPP Regional 1 setelah \asing{redesign}}
+    \label{fig:pis-sesudah}
+\end{figure}
 
-Penyebutan judul tabel dalam teks menggunakan perintah \texttt{ref}, misalnya Tabel \ref{tab:tabel1}.
-Gunakan huruf kapital pada kata "Tabel" saat menyebutkan tabel dalam teks.
+% ============================================================
+\section{Pengembangan Aplikasi SIMS}
+\label{sec:sims}
+SIMS adalah aplikasi web untuk mengelola data dan aktivitas \asing{stakeholder} Regional 1, yang sebelumnya dikelola secara manual melalui SharePoint. SIMS dikembangkan oleh tim beranggotakan empat orang dengan empat \asing{stream}, yaitu \asing{Frontend} \& UI\label{sk:ui}, \asing{Database} \& \asing{Backend}, \asing{Testing}, serta Dokumentasi \& Integrasi. Penulis bertanggung jawab pada \asing{stream Frontend} \& UI serta \asing{Database} \& \asing{Backend} untuk Modul \asing{Stakeholder Data}, \asing{Sponsorship \& Donation Reconciliation}, dan \asing{Approval}. Koordinasi dilakukan melalui \asing{daily scrum} dan kode dikelola menggunakan GitHub.
 
-Tabel \ref{tab:tabel1} menggunakan paket \textit{tabularx} untuk mengatur lebar kolom secara fleksibel. 
-Selain itu, tabel ini juga menggunakan \textit{threeparttable} untuk menambahkan catatan kaki pada tabel 
-dan opsi \texttt{X} agar lebar kolom fleksibel menyesuaikan lebar tabel.
-Catatan kaki pada tabel ini menggunakan perintah \texttt{tablenotes} yang disediakan oleh paket \textit{threeparttable}.
-Catatan kaki pada tabel ini menggunakan perintah \texttt{\textbackslash footnotemark} dan \texttt{\textbackslash footnotetext} untuk menambahkan catatan kaki pada tabel.
+SIMS terdiri atas enam modul utama yang dapat diakses melalui menu \asing{sidebar} aplikasi, sebagaimana dirangkum pada Tabel~\ref{tab:modul-sims}.
 
-Tabel \ref{tab:tabel2} menggunakan format standar \texttt{| l | c | r |}. 
-Tabel \ref{tab:tabel3} menggunakan lebar kolom tetap (\textit{fixed width}) menggunakan \texttt{p\{width\}}.
+\input{tables/tabel-modul-sims.tex}
 
-\begin{table} 
-  \centering
-    \begin{threeparttable}[t] % threeparttable agar bisa menambahkan catatan kaki pada tabel
-    \caption{Contoh tabel yang menggunakan \texttt{tabularx} untuk mengatur lebar kolom secara fleksibel. 
-    Selain itu, tabel ini juga menggunakan \texttt{threeparttable} untuk menambahkan catatan kaki pada tabel 
-    dan opsi \texttt{X} agar lebar kolom fleksibel menyesuaikan lebar tabel.}
-    \label{tab:tabel1}
-    \begin{tabularx}{0.6\textwidth}{| c | X| l | r @{}|} % @{} removes extra space at edges, X makes the column flexible width
-	    \hline
-	    No & Nama 	& Satuan 		& Harga \\
-	    \hline
-	    1 & Buku 	& Exemplar	& 25000 \\
-	    2 & Komputer	& Unit		& 2500000 \\
-	    3 & Pensil	& Buah		& 118900 \\
-	    \hline
-	  \end{tabularx} 
-    \begin{tablenotes}
-      \footnotesize
-      \item \footnotemark[1]Tabel harga berdasarkan data tahun 2023.
-      \item \footnotemark[2]Sumber: \url{https://www.example.com}
-    \end{tablenotes}
-  \end{threeparttable}
-\end{table}
+Pengembangan mengikuti \asing{Development Journey} Divisi IT (Gambar~\ref{fig:development-journey}), yaitu \asing{Initiation}, \asing{Planning}, \asing{Design}, \asing{Development}, dan \asing{Change Management}. Penulis bergabung saat proyek memasuki fase \asing{Design} dan \asing{Development}, sehingga kontribusi penulis berada pada fase \asing{Development} hingga awal \asing{Change Management}. Tahapan pengerjaan penulis dirangkum pada Tabel~\ref{tab:tahapan-sims}.
 
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\textwidth]{images/bab3/development-journey.png}
+    \caption{\asing{Development Journey} SIMS}
+    \label{fig:development-journey}
+\end{figure}
 
+\begin{itemize}
+    \item \asing{Initiation}: mengidentifikasi masalah pada sistem SharePoint yang masih manual dan merumuskan kebutuhan sistem yang terintegrasi.
+    \item \asing{Planning}: menentukan fitur dan kapabilitas SIMS, termasuk batasan ruang lingkup pengembangan.
+    \item \asing{Design}: merancang alur proses bisnis, \asing{data flow}, hak akses pengguna, struktur basis data, dan \asing{mockup} aplikasi pada Figma yang dituangkan dalam \asing{Functional Specification Design} (FSD)\label{sk:fsd}.
+    \item \asing{Development}: mengimplementasikan fitur sesuai FSD menggunakan Visual Studio (.NET) dan SQL Server.
+    \item \asing{Change Management}: memastikan sistem dapat digunakan tim \asing{Stakeholder Relations} melalui UAT dan pendampingan penggunaan.
+\end{itemize}
 
+% Jarak tambahan agar Tabel III.3 tidak menempel dengan daftar di atasnya
+\vspace{12pt}
+\input{tables/tabel-tahapan-sims.tex}
 
-\begin{table}[t] % pilihan opsi yang disarankan: t = top, b = bottom, h = here
-  \caption{Tabel yang menggunakan format standar \texttt{| l | c | r |}}
-  \label{tab:tabel2}
-	\begin{tabular}{ | l | c | r | }
-	\hline
-	Nama 	& Satuan 		& Harga \\
-	\hline
-	Buku 	& Exemplar	& 25000 \\
-	Komputer	& Unit		& 2500000 \\
-	Pensil	& Buah		& 118900 \\
-	\hline
-	\end{tabular}
-\end{table}
+\subsection{Persiapan dan Modul \asing{Stakeholder Data}}
+\label{subsec:stakeholder-data}
+Setelah pengenalan proyek oleh tim pengembang (\lampgbr{fig:b4}{B}), penulis menyiapkan lingkungan pengembangan (\asing{clone repository}, konfigurasi Visual Studio, dan basis data lokal di SSMS), dengan proses penyiapan basis data lokal ditunjukkan pada \lampgbr{fig:b6}{B}. Penulis kemudian mempelajari FSD serta \asing{mockup} Figma, lalu mengimplementasikan \asing{layout} utama (\asing{header}, \asing{sidebar}, dan \asing{footer}) yang digunakan seluruh modul dengan mengikuti standar ADS\label{sk:ads} yang berlaku di perusahaan (\lampgbr{fig:b5}{B}). Selanjutnya penulis mengembangkan Modul \asing{Stakeholder Data}, meliputi daftar \asing{stakeholder}, \asing{form} profil, analisis \asing{Power}, \asing{Interest}, \asing{Support}, \asing{Engagement}, dan \asing{Relationship}, serta \asing{Resume Stakeholder} (Gambar~\ref{fig:sims-stakeholder}). Pada minggu ke-5, penulis juga membantu antarmuka Modul \asing{Engagement Activity}.
 
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\textwidth]{images/bab3/sims-stakeholder.png}
+    \caption{Cuplikan tampilan Modul \asing{Stakeholder Data} pada aplikasi SIMS}
+    \label{fig:sims-stakeholder}
+\end{figure}
 
-\begin{table}[t] % pilihan opsi yang disarankan: t = top, b = bottom, h = here
-  \centering
-  \caption{Tabel yang lebar kolomnya dibuat tetap}
-  \label{tab:tabel3}
-	\begin{tabular}{  p{0.2\textwidth} | p{0.2\textwidth} | p{0.2\textwidth}  }
-	\hline
-	\textbf{Nama} 	& \textbf{Satuan} 		& \textbf{Harga} \\
-	\hline
-	Buku 	& Exemplar	& 25000 \\
-	\emph{Komputer}	& Unit		& 2500000 \\
-	Pensil	& Buah		& 118900 \\
-	\hline
-	\end{tabular}
-\end{table}
+Pada tahap ini, sebagian pekerjaan harus diulang karena \asing{mockup user} berbeda dengan desain Figma dan beberapa modul seperti \asing{Master Data} belum terdefinisi. Contohnya, \asing{form} awalnya hanya memiliki tombol hapus, padahal \asing{user} membutuhkan tombol \asing{edit}. Selain itu, kode awal penulis belum mengikuti standar tim yang memisahkan lapisan \asing{Abstraction}, \asing{Infrastructure}, \asing{Entity Framework}, dan \asing{Web}, sehingga perlu dirapikan. Sejak itu, penulis selalu mengonfirmasi arahan dalam \asing{daily scrum} sebelum mengerjakan.
 
-% -- Example of importing table from external file --
-\subsubsection{Mengimpor Tabel dari Berkas Eksternal}
+\subsection{Fitur \asing{History} dan \asing{Approval}}
+\label{subsec:history-approval}
+Fitur \asing{History} mencatat setiap perubahan status sebagai jejak audit, sedangkan fitur \asing{Approval} mengatur \asing{review} dan persetujuan berjenjang berdasarkan \asing{role} pengguna. SIMS menerapkan hak akses berbasis peran (\asing{role-based access}), berbeda dengan SharePoint yang sebelumnya belum memiliki pembagian peran formal. Pembagian \asing{role} yang menjadi dasar alur \asing{Approval} ditunjukkan pada Tabel~\ref{tab:hak-akses}.
 
-Untuk kerapian penulisan, tabel tidak harus ditulis di dokumen utama. Sebagai contoh, Tabel \ref{tab:tabel4} diimpor dari berkas eksternal \texttt{table/tabel1.tex} menggunakan perintah \texttt{input}. 
-Dengan demikian, jika tabel tersebut perlu diubah, cukup mengubah pada berkas eksternal tersebut tanpa perlu mengubah pada berkas dokumen utama ini.
+\input{tables/tabel-hak-akses.tex}
 
-\input tables/tabel1.tex
+\subsection{\asing{Reconciliation} dan \asing{Checkpoint} dengan \asing{User}}
+\label{subsec:reconciliation}
+Penulis mengembangkan fitur \asing{reconciliation} pada Modul \asing{Sponsorship \& Donation}, yaitu pencatatan realisasi bantuan yang merujuk pada data \asing{submission} yang telah disetujui sebagai bahan pelaporan. Pada minggu yang sama, tim melakukan \asing{checkpoint} secara luring bersama \asing{user} dari tim \asing{Stakeholder Relations}. Masukan \asing{user} dirangkum pada Tabel~\ref{tab:masukan-user}, lalu dibagi sesuai modul masing-masing anggota; penulis menindaklanjuti masukan pada Modul \asing{Stakeholder Data}.
 
+\input{tables/tabel-masukan-user.tex}
 
-% -- Example of long table --
-\subsubsection{Tabel yang Sangat Panjang}
-Jika tabel terlalu panjang sehingga tidak muat dalam satu halaman, gunakan paket 
-\textit{longtable} untuk membuat tabel yang dapat terpotong ke halaman berikutnya, 
-seperti pada Tabel \ref{tab:long}. 
+\subsection{Penyempurnaan, Integrasi, dan UAT}
+\label{subsec:uat}
+Pada minggu ke-8, penulis menyeragamkan bahasa pada seluruh label dan pesan sistem, menambahkan validasi \asing{file} yang melebihi kapasitas, memperbaiki \asing{filter} Status, serta menyempurnakan antarmuka \asing{Submission} dan \asing{Reconciliation}.
 
-\input tables/longtable1.tex
+Pada minggu ke-9, pekerjaan seluruh anggota di-\asing{merge} ke \asing{branch development} dan memunculkan \asing{error} akibat perbedaan implementasi antar modul, seperti relasi basis data antar \asing{form} dan sinkronisasi data \asing{master}. Penulis memperbaiki \asing{workflow} dan \asing{navbar} yang terdampak. Pada minggu ke-10, penulis juga menemukan dan memperbaiki \asing{bug} pada \asing{Detail Sponsorship \& Donation} di fitur \asing{Reviewer} dan \asing{Approval}, yaitu data yang tidak terhubung ke basis data.
 
-\subsection{Penulisan Rumus atau Persamaan Matematika Menggunakan {\LaTeX} dan Penomorannya}
-Contoh rumus matematika dapat ditulis seperti pada Persamaan \ref{eq:contoh1} di bawah ini. 
-Penomoran persamaan diletakkan di sebelah kanan, dan rumus ditulis dalam mode \textit{display math}.
-\begin{equation}
-E = mc^2
-\label{eq:contoh1}
-\end{equation}
+UAT dilaksanakan secara daring pada minggu ke-10 dan dihadiri Bapak Dwi dan Ibu Irma selaku pengarah proyek, tim pengembang, serta \asing{user} (\lampgbr{fig:b8}{B}). Tim menjelaskan setiap fitur secara singkat, lalu \asing{user} mengisi dokumen UAT dengan penilaian Lulus, Gagal, atau Lulus dengan catatan (Gambar~\ref{fig:uat-sims}). Setelah itu, penulis melakukan pengujian ulang untuk memastikan perbaikan sesuai \asing{feedback user}. Secara keseluruhan, kontribusi penulis pada SIMS meliputi implementasi \asing{layout} utama aplikasi sesuai standar ADS, antarmuka pada lapisan \asing{Web}, serta logika bisnis dan basis data pada lapisan \asing{Abstraction}, \asing{Infrastructure}, dan \asing{Entity Framework} untuk modul yang menjadi tanggung jawabnya.
 
-Contoh lain penulisan rumus matematika yang lebih kompleks dapat ditulis seperti pada Persamaan \ref{eq:rumus2}.
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\textwidth]{images/bab3/uat-sims.png}
+    \caption{Cuplikan dokumen hasil UAT aplikasi SIMS}
+    \label{fig:uat-sims}
+\end{figure}
 
-\begin{align}
-f(x) &= ax^2 + bx + c \\
-f'(x) &= \frac{d}{dx}(ax^2 + bx + c) \notag \\ % tidak menampilkan nomor pada baris ini
-      &= 2ax + b \label{eq:rumus2}
-\end{align}
+% ============================================================
+\section{Penyusunan \asing{User Manual} dan TKI}
+\label{sec:um-tki}
+Penulis menyusun \asing{User Manual} (panduan praktis bagi pengguna) dan TKI (panduan resmi berformat baku perusahaan) untuk dua \asing{dashboard} Power BI Zona 4 yang bukan buatan penulis. Karena itu, penulis terlebih dahulu menjelajahi setiap halaman \asing{dashboard}, lalu menanyakan bagian yang belum dipahami dan mengonfirmasi isi dokumen kepada mentor.
 
-Jika rumus terlalu panjang untuk ditulis dalam satu baris, gunakan lingkungan \textit{multline} seperti pada Persamaan \ref{eq:rumus3} di bawah ini.
-\begin{multline} 
-y = a_0 + a_1x + a_2x^2 + a_3x^3 + a_4x^4 + a_5x^5 + a_6x^6 + a_7x^7 \\
-    + a_8x^8 + a_9x^9 + a_{10}x^{10} \label{eq:rumus3}
-\end{multline}
+\subsection{\asing{Integrated Production Operations Dashboard} (i-POD)}
+\label{subsec:ipod}
+i-POD Zona 4 adalah \asing{dashboard monitoring} yang menampilkan informasi operasional produksi minyak dan gas Zona 4 secara terintegrasi. \asing{Dashboard} ini terdiri atas sembilan halaman, yaitu \asing{Homepage}, \asing{Oil Production}, \asing{Oil Transport/Lifting}, \asing{Water Management}, \asing{Project Management}, \asing{Work Plan}, \asing{Activity Project}, \asing{Gas Production \& Transport}, dan \asing{Low/Off Gain} \& LPO.
 
-Jika ada penurunan rumus yang terdiri dari beberapa baris, namun tidak memerlukan penomoran pada setiap baris, gunakan lingkungan \textit{align*}, misalnya:
+\asing{User Manual} disusun pada minggu ke-2. Dokumen ini menjelaskan elemen umum pada setiap halaman, seperti menu navigasi atas, tanggal produksi terakhir, tombol \asing{help}, dan ringkasan \asing{milestone project}, lalu menjelaskan isi setiap halaman (Gambar~\ref{fig:um-ipod}). TKI disusun bertahap di sela pengembangan SIMS pada minggu ke-4 s.d. ke-6. Penyusunannya mengikuti format baku perusahaan, seperti nomor dokumen, kolom revisi, dan susunan langkah kerja yang terstruktur (Gambar~\ref{fig:tki-ipod}).
 
-\begin{align*} 
-S &= \sum_{i=1}^{n} i^2 \\
-  &= 1^2 + 2^2 + 3^2 + \cdots + n^2 \\
-  &= \frac{n(n + 1)(2n + 1)}{6}
-\intertext{Contoh lainnya adalah rumus untuk mencari nilai rata-rata fungsi $f(x)$ pada interval $[p, q]$:}
-\bar{f} &= \frac{1}{q - p} \int_{p}^{q} f(x) \, dx \\
-        &= \frac{1}{q - p} \int_{p}^{q} (ax^2 + bx + c) \, dx \\
-        &= \frac{1}{q - p} \left[ \frac{a}{3}x^3 + \frac{b}{2}x^2 + cx \right]_p^q \\
-        &= \frac{a(q^3 - p^3)}{3(q - p)} + \frac{b(q^2 - p^2)}{2(q - p)} + c \label{eq:rumus4}
-\end{align*}
+\begin{figure}[H]
+    \centering
+    \fbox{\includegraphics[height=5.8cm]{images/bab3/um-ipod-cover.png}}\hspace{0.5cm}
+    \fbox{\includegraphics[height=5.8cm]{images/bab3/um-ipod-isi.png}}
+    \caption{Cuplikan \asing{User Manual} i-POD}
+    \label{fig:um-ipod}
+\end{figure}
 
+\begin{figure}[H]
+    \centering
+    \fbox{\includegraphics[height=5.8cm]{images/bab3/tki-ipod-cover.png}}\hspace{0.5cm}
+    \fbox{\includegraphics[height=5.8cm]{images/bab3/tki-ipod-isi.png}}
+    \caption{Cuplikan TKI i-POD}
+    \label{fig:tki-ipod}
+\end{figure}
 
+\subsection{\asing{Equipment Integrity Dashboard} Zona 4}
+\label{subsec:equipment-integrity}
+\asing{Equipment Integrity Dashboard} Zona 4 menampilkan status integritas peralatan di Zona 4, yaitu Bejana Tekan, Tangki Penimbun, dan \asing{Pipeline}. \asing{Dashboard} ini terdiri atas lima halaman, yaitu \asing{Equipment Integrity} Zona 4 (\asing{Homepage}), Bejana Tekan Zona 4 (\asing{Summary}), \asing{Action Tracking} Bejana Tekan, Tangki Penimbun Zona 4 (\asing{Summary}), dan \asing{Action Tracking} Tangki.
 
-\subsection{Penulisan Kode Program, \textit{Script} atau \textit{Pseudocode}}
-Contoh penulisan kode program, \textit{script}, atau \textit{pseudocode} dapat dilihat seperti pada \textit{listing} \ref{lst:binary_iter}. 
-Gunakan paket \textit{listings} untuk menulis \textit{source code} dalam bahasa pemrograman tertentu. 
-Kode seperti ini disebut dengan istilah \textit{listing}. 
-Kode program, \textit{script}, atau \textit{pseudocode} yang relatif pendek dapat ditulis di dalam
-dokumen utama. Namun, jika kode programnya sangat panjang, sebaiknya ditulis di berkas terpisah dan diletakkan di lampiran.
+\asing{User Manual} dan TKI \asing{dashboard} ini disusun pada minggu ke-10, menjelang akhir masa kerja praktik. Karena waktunya singkat, penulis memakai struktur dan format dokumen i-POD sebagai acuan agar penyusunan lebih cepat. Cuplikan dokumen ditunjukkan pada Gambar~\ref{fig:um-ei} dan Gambar~\ref{fig:tki-ei}.
 
-\subsection{Penulisan Algoritma}
-Contoh penulisan algoritma dapat dilihat pada Algoritma \ref{alg:binary-search}. Ada beberapa paket yang dapat digunakan untuk menulis algoritma,
-misalnya \textit{algorithm2e}, \textit{algorithmic}, dan \textit{algpseudocode}. 
-Pada contoh ini digunakan paket \textit{algorithmic} untuk menulis algoritma. Setiap paket memiliki sintaks yang berbeda-beda.
-Oleh karena itu, pelajari dokumentasi paket yang digunakan untuk menulis algoritma.
+\begin{figure}[H]
+    \centering
+    % Dua cuplikan kiri-kanan, tinggi sama dengan gambar cuplikan lain (5.8cm);
+    % sisi kiri-kanan cuplikan isi yang kosong dipotong (trim) agar muat berdampingan
+    \fbox{\includegraphics[height=5.8cm]{images/bab3/um-ei-cover.png}}\hspace{0.5cm}
+    \fbox{\includegraphics[trim=110 0 105 0,clip,height=5.8cm]{images/bab3/um-ei-isi.png}}
+    \caption{Cuplikan \asing{User Manual Dashboard Equipment Integrity} Zona 4}
+    \label{fig:um-ei}
+\end{figure}
 
+\begin{figure}[H]
+    \centering
+    \fbox{\includegraphics[height=5.8cm]{images/bab3/tki-ei-cover.png}}\hspace{0.5cm}
+    \fbox{\includegraphics[height=5.8cm]{images/bab3/tki-ei-isi.png}}
+    \caption{Cuplikan TKI \asing{Dashboard Equipment Integrity} Zona 4}
+    \label{fig:tki-ei}
+\end{figure}
 
-\input{listings/binary-search-python.tex}
+% ============================================================
+\section{Kegiatan Pendukung dan Non-teknis}
+\label{sec:kegiatan-pendukung}
+Selain pekerjaan utama, penulis mengikuti kegiatan perusahaan yang mendukung pemahaman bisnis dan budaya kerja (Tabel~\ref{tab:kegiatan-pendukung}). Dokumentasi beberapa kegiatan tersebut, yaitu Komet Webinar serta presentasi final kerja praktik, ditunjukkan pada Gambar~\ref{fig:b3}, Gambar~\ref{fig:b11}, dan Gambar~\ref{fig:b12} pada Lampiran~B. Penulis juga menjalankan tugas administratif, yaitu mengisi \asing{timesheet} harian (\lampgbr{fig:timesheet}{A}), melaporkan progres kepada mentor, dan melengkapi \asing{Summary \& Exit Checklist} (\lampgbr{fig:exit-checklist}{A}).
 
+\input{tables/tabel-kegiatan-pendukung.tex}
 
-\input{algorithms/binary-search-alg.tex}
+% ============================================================
+\section{Tindakan Profesional dan Etika Profesi}
+\label{sec:etika}
+Selama kerja praktik, penulis menerapkan sikap profesional sebagai berikut.
+\begin{itemize}
+    \item Menjaga kerahasiaan data produksi, investasi, dan \asing{stakeholder}.
+    \item Mematuhi standar penulisan kode, struktur lapisan aplikasi, dan alur kerja GitHub tim.
+    \item Bertanggung jawab atas pekerjaan, termasuk memperbaiki \asing{bug} dan melakukan pengujian ulang sebelum pekerjaan dinyatakan selesai.
+    \item Melaporkan progres secara berkala dan menyampaikan kendala lebih awal kepada mentor dan tim.
+    \item Menjadikan masukan \asing{user} dan mentor sebagai acuan utama dalam setiap revisi.
+    \item Disiplin terhadap jam kerja 07.00--16.00 WIB, baik saat WFO maupun WFH, serta mematuhi budaya HSSE perusahaan.
+\end{itemize}
+
+% ============================================================
+\section{Kendala dan Solusi}
+\label{sec:kendala}
+Kendala yang dihadapi selama kerja praktik beserta solusinya dirangkum pada Tabel~\ref{tab:kendala-solusi}.
+
+\input{tables/tabel-kendala-solusi.tex}

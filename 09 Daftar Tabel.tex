@@ -1,5 +1,13 @@
 \cleardoublepage
-\renewcommand{\cftlottitlefont}{\hfill\large\bfseries\MakeUppercase}
-\renewcommand{\cftafterlottitle}{\hfill}
-\listoftables
+% Judul DAFTAR ... di tengah halaman. Perataan tengah diletakkan langsung di
+% dalam nama judul (\hfill kiri dan kanan pada baris yang sama) sehingga
+% berfungsi di tocloft lama maupun tocloft v3 (MiKTeX 2026). Jangan menaruh
+% perintah yang mengambil argumen (\MakeUppercase, \makebox) di akhir
+% \cftlottitlefont, dan jangan mengubah \cftlottitlename (di tocloft v3 isinya
+% nama perintah judul, bukan teks judul); cukup ubah \list...name di bawah.
+\renewcommand{\cftlottitlefont}{\large\bfseries}
+\renewcommand{\listtablename}{\hfill DAFTAR TABEL\hfill\null}
+\renewcommand{\cftafterlottitle}{}
+\setlength{\cfttabnumwidth}{3em}
 \addcontentsline{toc}{chapter}{DAFTAR TABEL}
+\listoftables

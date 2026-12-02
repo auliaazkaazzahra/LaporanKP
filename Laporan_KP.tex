@@ -1,106 +1,158 @@
 % !TeX root = Laporan_KP.tex
 %
-% Versi 1.0 (menggunakan kelas KP.cls)
+% Laporan Kerja Praktik
+% Redesign Dashboard Operasional dan Pengembangan Aplikasi
+% Stakeholder Information Management System (SIMS) di PT Pertamina Hulu Rokan
 %
-% Template Laporan KP
-% Program Studi Sistem dan Teknologi Informasi
-% Sekolah Teknik Elektro dan Informatika
-% Institut Teknologi Bandung
+% Aulia Azka Azzahra - 18223131
+% Program Studi Sistem dan Teknologi Informasi, STEI ITB
 %
-% Dibuat oleh: IGB Baskara Nugraha
-% Email: baskara@itb.ac.id
+% Template: Template Laporan KP STI ITB (IGB Baskara Nugraha), kelas KP.cls
 %
-% Petunjuk penggunaan:
-% 1. Ada 3 berkas utama: Laporan_KP.tex (berkas ini), laporankp.cls (kelas
-%    dokumen berisi seluruh pengaturan format), dan daftar-pustaka.bib
-%    (berkas daftar pustaka).
-% 2. Sunting setiap file .tex sesuai dengan kebutuhan Anda.
-% 3. Sunting atau generate isi daftar-pustaka.bib dengan referensi yang Anda
-%    gunakan, sesuai dengan format BibLaTeX.
-% 4. Simpan ketiga berkas tersebut (dan berkas .tex bab lainnya) dalam satu
-%    folder yang sama.
-% 5. Kompilasi file Laporan_KP.tex menggunakan XeLaTeX dan Biber (lihat
-%    urutan cara kompilasi di bawah).
-% 6. Hasil kompilasi adalah file Laporan_KP.pdf yang siap dicetak.
-%
-% Urutan cara kompilasi (melalui command line):
+% Urutan kompilasi:
 % 1. xelatex Laporan_KP.tex
 % 2. biber Laporan_KP
 % 3. xelatex Laporan_KP.tex
 % 4. xelatex Laporan_KP.tex
 %
-% Catatan:
-% - Pastikan Anda telah menginstal paket-paket LaTeX yang diperlukan, termasuk
-%   biblatex-chicago dan fontspec.
-% - Gunakan editor LaTeX yang mendukung XeLaTeX, seperti TeXstudio, Overleaf, atau lainnya.
-% - Seluruh pengaturan tampilan dokumen (font, margin, judul bab, daftar isi,
-%   dsb.) kini berada di dalam berkas kelas "KP.cls". Sunting berkas
-%   tersebut jika Anda ingin mengubah format dokumen.
-%
-% NOTE: Abaikan error di longtable tentang infinite glue shrinkage. Ini bukan error yang mengganggu.
-%
 \documentclass{KP}
 
-% --- Daftar Pustaka: Baca file yang berisi daftar pustaka ---
+% --- Daftar Pustaka ---
 \addbibresource{daftar-pustaka.bib}
+\DefineBibliographyStrings{english}{
+  nodate    = {t.t.},
+  urlseen   = {diakses pada},
+  retrieved = {Diakses pada},
+  from      = {dari},
+  january   = {Januari},   february = {Februari}, march    = {Maret},
+  april     = {April},     may      = {Mei},      june     = {Juni},
+  july      = {Juli},      august   = {Agustus},  september = {September},
+  october   = {Oktober},   november = {November}, december = {Desember},
+}
 
 % ==========================================
-% AWAL DOKUMEN
+% ATURAN TATA LETAK HALAMAN
 % ==========================================
+% (1) Paragraf tidak boleh terpotong ke halaman berikutnya: jika tidak muat
+%     di sisa halaman, seluruh paragraf pindah ke halaman berikutnya.
+%     Tabel juga tidak dipotong (lihat folder tables/): jika tidak muat,
+%     seluruh tabel pindah ke halaman berikutnya.
+\interlinepenalty=10000
+\clubpenalty=10000
+\widowpenalty=10000
+\displaywidowpenalty=10000
+% (3) & (4) Judul (sub)bab tidak boleh tertinggal sendirian di bawah halaman
+%     dan judul yang langsung diikuti subjudul tetap satu halaman.
+%     Judul hanya dipindah ke halaman berikutnya jika sisa ruang benar-benar
+%     kurang dari N baris (\needspace bawaan sering melempar judul ke halaman
+%     berikutnya padahal sisa halaman masih cukup).
+\makeatletter
+\let\KP@oldsection\section
+\let\KP@oldsubsection\subsection
+\let\KP@oldsubsubsection\subsubsection
+% Pengecekan hanya dipasang jika judul ini tidak langsung mengikuti judul lain,
+% sehingga pasangan judul + subjudul tidak pernah dipisah.
+% Pengecekan dibuat sendiri (tanpa penalti tambahan seperti pada paket
+% needspace) agar hasilnya sama di semua versi MiKTeX/TeX Live: judul hanya
+% pindah halaman jika sisa ruang kurang dari #1 baris. Sisa ruang dicatat di
+% berkas .log (cari "KP-judul") untuk memudahkan pengecekan.
+\newcommand{\KP@keepwithnext}[1]{\if@nobreak\else
+  \par
+  \ifdim\pagegoal<\maxdimen
+    \dimen@=\pagegoal \advance\dimen@ -\pagetotal
+    \typeout{KP-judul: hlm \thepage, sisa \the\dimen@, perlu \the\dimexpr#1\baselineskip\relax}%
+    % sisa negatif = halaman sudah penuh dan TeX sendiri akan memindah halaman
+    \ifdim\dimen@>\z@ \ifdim\dimen@<#1\baselineskip \newpage\fi\fi
+  \fi
+\fi}
+\renewcommand{\section}{\KP@keepwithnext{5}\KP@oldsection}
+\renewcommand{\subsection}{\KP@keepwithnext{4}\KP@oldsubsection}
+\renewcommand{\subsubsection}{\KP@keepwithnext{4}\KP@oldsubsubsection}
+\makeatother
+% (5) Kalimat pengantar sebelum daftar (diakhiri titik dua) tidak boleh
+%     terpisah dari butir pertama daftarnya. Antarbutir boleh pindah halaman,
+%     tetapi satu butir tidak pernah terpotong.
+\setlist{beginpenalty=10000}
+% (6) Gambar dan tabel muncul tepat di tempat ditulis: gunakan [H].
+\floatplacement{figure}{H}
+\floatplacement{table}{H}
+% Jarak teks/daftar ke gambar atau tabel [H] di tengah teks
+\setlength{\intextsep}{12pt plus 2pt minus 2pt}
+% Gambar/tabel [H] yang tidak muat di sisa halaman dipindah sendiri ke halaman
+% berikutnya; teks dan judul subbab sebelumnya TETAP di halaman ini (tidak ikut
+% turun dan tidak meninggalkan ruang kosong besar di atasnya). Aturan ini
+% dibuat eksplisit agar hasilnya sama di semua versi MiKTeX/TeX Live.
+\makeatletter
+\newcommand{\KP@fitorbreak}{%
+  \ifdim\pagegoal<\maxdimen
+    \dimen@=\pagegoal \advance\dimen@ -\pagetotal
+    \dimen@ii=\ht\@currbox \advance\dimen@ii \dp\@currbox
+    \advance\dimen@ii \intextsep
+    \ifdim\dimen@ii>\dimen@ \newpage\fi
+  \fi}
+\renewcommand\float@endH{\@endfloatbox\par
+  \ifFBbuild\setbox\@currbox\float@makebox\columnwidth\fi
+  \KP@fitorbreak
+  \FR@iffloatHaslist
+   {\floatHpenalties\relax
+    \addpenalty\@beginparpenalty}\relax
+  \vskip\intextsep
+  \box\@currbox\par
+  \FR@iffloatHaslist
+   {\addpenalty\@endparpenalty\@endpetrue}\relax
+  \vskip\intextsep\relax}
+\makeatother
+% (7) Jangan regangkan spasi antarparagraf supaya halaman penuh sampai bawah.
+\raggedbottom
+\setlength{\parskip}{12pt}
+% (8) Kata yang tidak boleh dipenggal di akhir baris (misalnya re-design)
+\babelhyphenation{redesign diredesain}
+
+% --- Perintah bantuan ---
+% Istilah asing ditulis miring
+\newcommand{\asing}[1]{\textit{#1}}
+% Rujukan gambar di lampiran, contoh: \lampgbr{fig:b1}{B}
+\newcommand{\lampgbr}[2]{Gambar~\ref{#1} pada Lampiran~#2}
+
 \begin{document}
 
 % ==========================================
 % HALAMAN AWAL (FRONTMATTER)
 % ==========================================
 \frontmatter
-% --- Daftar Isi: Tampilan daftar isi untuk bagian frontmatter ---
 \frontmatterToc
 
-% --- File: berikan tanda comment (%) pada baris \input di bawah ini jika tidak digunakan ---
 \input{01 Halaman Judul.tex}
 \input{02 Lembar Pengesahan.tex}
 \input{03 Lembar Pernyataan.tex}
 \input{04 Abstrak.tex}
 \input{05 Kata Pengantar.tex}
 \input{06 Daftar Isi.tex}
-%\input{07 Daftar Lampiran.tex} % Optional. Daftar lampiran sudah ada di dalam daftar isi.
 \input{08 Daftar Gambar.tex}
 \input{09 Daftar Tabel.tex}
-\input{10 Daftar Algoritma.tex}
-\input{11 Daftar Listing.tex}
 \input{12 Daftar Singkatan.tex}
-\input{13 Daftar Simbol.tex}
 
 % ==========================================
-% BAGIAN UTAMA DOKUMEN (MAINMATTER)
+% BAGIAN UTAMA (MAINMATTER)
 % ==========================================
 \mainmatter
-% --- Daftar Isi: Tampilan daftar isi untuk bagian mainmatter ---
 \mainmatterToc
 
 \input{Bab I - Pendahuluan.tex}
-
 \input{Bab II - Organisasi dan Lingkungan.tex}
-
 \input{Bab III - Pekerjaan.tex}
-
 \input{Bab IV - Penutup.tex}
 
-
-
-
 % ==========================================
-% DAFTAR PUSTAKA (Cetak isi daftar pustaka)
+% DAFTAR PUSTAKA
 % ==========================================
 \cleardoublepage
 \printbibliography[title={DAFTAR PUSTAKA}]
 
 % ==========================================
-% LAMPIRAN (optional)
+% LAMPIRAN
 % ==========================================
 \appendix
-
-% --- Lampiran: Berikan tanda comment (%) pada baris \input di bawah ini jika tidak digunakan
 \begin{appendices}
 \input{Lampiran-A.tex}
 \input{Lampiran-B.tex}
