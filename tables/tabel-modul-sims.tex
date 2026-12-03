@@ -1,6 +1,7 @@
 % Tabel boleh berlanjut ke halaman berikutnya (longtable). Pada halaman
 % lanjutan, judul tabel diulang dengan keterangan "(lanjutan)" beserta
-% baris judul kolomnya.
+% baris judul kolomnya. Di bawah potongan tabel yang berlanjut ditulis
+% "Bersambung ke halaman berikutnya".
 {\renewcommand{\arraystretch}{1.15}
 \begin{longtable}{|>{\raggedright\arraybackslash}p{3.4cm}|>{\raggedright\arraybackslash}p{8.6cm}|}
 \caption{Ringkasan modul aplikasi SIMS}\label{tab:modul-sims}\\
@@ -13,6 +14,9 @@
 \textbf{Modul} & \textbf{Deskripsi} \\
 \hline
 \endhead
+\multicolumn{2}{r}{\small\textit{Bersambung ke halaman berikutnya}}\\
+\endfoot
+\endlastfoot
 \asing{Stakeholder Data} & Profil dan analisis \asing{stakeholder} (\asing{Power, Interest, Support, Engagement, Relationship}) serta \asing{Resume Stakeholder}. \\
 \hline
 \asing{Issue} & Pengelolaan isu berdasarkan kategori, risiko, dan prioritas yang terhubung dengan \asing{stakeholder}. \\

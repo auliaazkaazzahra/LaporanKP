@@ -1,6 +1,7 @@
 % Tabel boleh berlanjut ke halaman berikutnya (longtable). Pada halaman
 % lanjutan, judul tabel diulang dengan keterangan "(lanjutan)" beserta
-% baris judul kolomnya.
+% baris judul kolomnya. Di bawah potongan tabel yang berlanjut ditulis
+% "Bersambung ke halaman berikutnya".
 {\renewcommand{\arraystretch}{1.15}
 \begin{longtable}{|>{\raggedright\arraybackslash}p{3.4cm}|>{\raggedright\arraybackslash}p{8.6cm}|}
 \caption{Tahapan pengerjaan SIMS oleh penulis}\label{tab:tahapan-sims}\\
@@ -13,6 +14,9 @@
 \textbf{Waktu} & \textbf{Fokus Pengerjaan} \\
 \hline
 \endhead
+\multicolumn{2}{r}{\small\textit{Bersambung ke halaman berikutnya}}\\
+\endfoot
+\endlastfoot
 Minggu ke-3 & Pengenalan proyek, \asing{setup project} dan basis data lokal, implementasi \asing{layout} utama (\asing{header, sidebar, footer}) sesuai standar ADS. \\
 \hline
 Minggu ke-4 s.d. ke-5 & Antarmuka dan logika Modul \asing{Stakeholder Data}, membantu antarmuka Modul \asing{Engagement}. \\

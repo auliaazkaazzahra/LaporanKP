@@ -1,6 +1,7 @@
 % Tabel boleh berlanjut ke halaman berikutnya (longtable). Pada halaman
 % lanjutan, judul tabel diulang dengan keterangan "(lanjutan)" beserta
-% baris judul kolomnya.
+% baris judul kolomnya. Di bawah potongan tabel yang berlanjut ditulis
+% "Bersambung ke halaman berikutnya".
 {\renewcommand{\arraystretch}{1.15}
 \begin{longtable}{|>{\raggedright\arraybackslash}p{4.1cm}|>{\raggedright\arraybackslash}p{2.5cm}|>{\raggedright\arraybackslash}p{2.4cm}|>{\raggedright\arraybackslash}p{3.2cm}|}
 \caption{Ringkasan pekerjaan selama kerja praktik}\label{tab:ringkasan-pekerjaan}\\
@@ -13,6 +14,9 @@
 \textbf{Pekerjaan} & \textbf{Waktu} & \textbf{Sifat Pekerjaan} & \textbf{\asing{Tools}} \\
 \hline
 \endhead
+\multicolumn{4}{r}{\small\textit{Bersambung ke halaman berikutnya}}\\
+\endfoot
+\endlastfoot
 \asing{Redesign Dashboard Production Performance} dan Target PIS/PPP Regional 1 & Minggu ke-1 s.d. Minggu ke-3 & Individu & Figma, Power BI \\
 \hline
 Pengembangan aplikasi SIMS & Minggu ke-3 s.d. Minggu ke-10 & Tim (4 orang) & Visual Studio (.NET), SQL Server (SSMS), GitHub, Figma \\

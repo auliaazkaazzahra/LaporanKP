@@ -1,6 +1,7 @@
 % Tabel boleh berlanjut ke halaman berikutnya (longtable). Pada halaman
 % lanjutan, judul tabel diulang dengan keterangan "(lanjutan)" beserta
-% baris judul kolomnya.
+% baris judul kolomnya. Di bawah potongan tabel yang berlanjut ditulis
+% "Bersambung ke halaman berikutnya".
 {\renewcommand{\arraystretch}{1.15}
 \begin{longtable}{|>{\raggedright\arraybackslash}p{2.8cm}|>{\raggedright\arraybackslash}p{4.4cm}|>{\raggedright\arraybackslash}p{4.6cm}|}
 \caption{Kegiatan pendukung selama kerja praktik}\label{tab:kegiatan-pendukung}\\
@@ -13,6 +14,9 @@
 \textbf{Waktu} & \textbf{Kegiatan} & \textbf{Manfaat} \\
 \hline
 \endhead
+\multicolumn{3}{r}{\small\textit{Bersambung ke halaman berikutnya}}\\
+\endfoot
+\endlastfoot
 Minggu ke-1 & \asing{Onboarding} perusahaan dan tugas mempelajari artikel SPE\label{sk:spe}-205718-MS & Memperkaya pengetahuan domain untuk memahami data produksi. \\
 \hline
 Minggu ke-1 dan ke-9 & IT HSSE \& Program Budaya \asing{Monthly Meeting} & Memahami budaya keselamatan kerja dan nilai budaya IT Regional 1. \\
